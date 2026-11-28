@@ -1,0 +1,1755 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>Velocity Motors Atelier | Curated Luxury & Hypercar Marketplace</title>
+  <meta name="description" content="Private automotive atelier serving discerning collectors globally. Precision engineering, peerless curation, and discreet acquisition of the world's most coveted hypercars."/>
+  
+  <!-- Typography & Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+  
+  <style>
+    @layer base {
+      html, body {
+        margin: 0;
+        padding: 0;
+        background-color: #111317;
+        color: #e2e2e6;
+        scroll-behavior: smooth;
+      }
+      body {
+        overscroll-behavior: none;
+      }
+    }
+    /* Custom luxury gold scrollbar */
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #0c0e11;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #282a2d;
+      border-radius: 3px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #d4af37;
+    }
+    .gold-glow {
+      box-shadow: 0 0 25px rgba(212, 175, 55, 0.25);
+    }
+    .gold-glow-lg {
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.75), 0 0 40px rgba(212, 175, 55, 0.12);
+    }
+    .glass-carbon {
+      background: rgba(20, 23, 29, 0.85);
+      backdrop-filter: blur(16px);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .gold-border-top {
+      border-top: 1px solid rgba(212, 175, 55, 0.4);
+    }
+  </style>
+
+  <!-- Tailwind Configuration matching DESIGN.md -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#f2ca50",
+            "primary-container": "#d4af37",
+            "on-primary": "#3c2f00",
+            "on-primary-container": "#554300",
+            "primary-fixed": "#ffe088",
+            "primary-fixed-dim": "#e9c349",
+            "surface": "#111317",
+            "surface-dim": "#111317",
+            "surface-bright": "#37393d",
+            "surface-container-lowest": "#0c0e11",
+            "surface-container-low": "#1a1c1f",
+            "surface-container": "#1e2023",
+            "surface-container-high": "#282a2d",
+            "surface-container-highest": "#333538",
+            "on-surface": "#e2e2e6",
+            "on-surface-variant": "#d0c5af",
+            "secondary": "#bbc8d5",
+            "secondary-container": "#3e4a56",
+            "on-secondary": "#25323c",
+            "outline": "#99907c",
+            "outline-variant": "#4d4635",
+            "tertiary": "#efcb60",
+            "error": "#ffb4ab",
+            "error-container": "#93000a"
+          },
+          borderRadius: {
+            "DEFAULT": "0.125rem",
+            "md": "0.25rem",
+            "lg": "0.375rem",
+            "xl": "0.5rem",
+            "full": "9999px"
+          },
+          spacing: {
+            "space-xs": "0.25rem",
+            "space-sm": "0.5rem",
+            "space-md": "1rem",
+            "space-lg": "1.5rem",
+            "space-xl": "2.5rem",
+            "margin": "3.5rem"
+          },
+          fontFamily: {
+            "display": ["Syne", "sans-serif"],
+            "body": ["Plus Jakarta Sans", "sans-serif"],
+            "headline": ["Syne", "sans-serif"]
+          }
+        }
+      }
+    };
+  </script>
+</head>
+<body class="bg-surface font-body text-on-surface antialiased selection:bg-primary-container selection:text-on-primary-container min-h-screen flex flex-col">
+
+  <!-- ================= HEADER & NAVIGATION ================= -->
+  <header class="fixed top-0 w-full z-50 bg-surface-container-lowest/95 backdrop-blur-md shadow-[0_4px_30px_rgba(0,0,0,0.8)] border-b border-white/5">
+    <div class="h-20 w-full px-space-md sm:px-space-xl flex items-center justify-between">
+      
+      <!-- Logo & Emblem -->
+      <div class="flex items-center gap-space-lg">
+        <a class="flex items-center gap-space-sm group" href="#home" onclick="VelocityApp.navigate('home')">
+          <img alt="VELOCITY MOTORS Emblem" class="h-8 w-auto object-contain transition-transform group-hover:scale-105" src="https://lh3.googleusercontent.com/aida/AEtjO1XZQJRscmIzPSD2tRtVr8Fd4jh6bb2oZPHRDkDbZGyanTPbW1YSUTsc3-icMbdl96XzKGbYueM-aH-4hRs2xMNHuRlc0HCLNJuPCC-AM8V74Cb8AsnjNQPCwGMnJJBwAAGHy8RdCaLLidHR1Dyzvakes9xiph-E3DYf168EiUUJN19UmsgnYC2VNH2c7FPryFf2sIMENCggrc21MhxDXw4HcIFYWWX25lri6Pg2Ije7"/>
+          <div class="flex flex-col">
+            <span class="font-display text-xl uppercase tracking-wider text-on-surface leading-none font-bold">Velocity</span>
+            <span class="text-[10px] uppercase tracking-widest text-primary font-bold">Motors Atelier</span>
+          </div>
+        </a>
+      </div>
+
+      <!-- Desktop Navigation Menu -->
+      <nav class="hidden xl:flex items-center gap-space-lg">
+        <a class="py-space-sm transition-colors text-primary font-bold shadow-[inset_0_-2px_0_0_#f2ca50]" data-path="home" href="#home" onclick="VelocityApp.navigate('home')">Home</a>
+        
+        <div class="relative flex items-center">
+          <a class="text-on-surface-variant hover:text-on-surface text-sm font-semibold py-space-sm transition-colors" data-path="inventory" href="#inventory" onclick="VelocityApp.navigate('inventory')">Explore Cars</a>
+          <span class="ml-1.5 text-[10px] px-1.5 py-0.5 rounded-DEFAULT bg-surface-container-high text-primary uppercase font-bold tracking-wider">10 Allocations</span>
+        </div>
+
+        <a class="text-on-surface-variant hover:text-on-surface text-sm font-semibold py-space-sm transition-colors" data-path="categories" href="#categories" onclick="VelocityApp.navigate('categories')">Categories</a>
+
+        <div class="relative flex items-center">
+          <a class="text-on-surface-variant hover:text-on-surface text-sm font-semibold py-space-sm transition-colors" data-path="compare" href="#compare" onclick="VelocityApp.navigate('compare')">Compare</a>
+          <span class="ml-1.5 text-[10px] px-1.5 py-0.5 rounded-DEFAULT bg-primary-container text-on-primary-container uppercase font-bold" id="header-compare-badge">3 Selected</span>
+        </div>
+
+        <a class="text-on-surface-variant hover:text-on-surface text-sm font-semibold py-space-sm transition-colors" data-path="about" href="#about" onclick="VelocityApp.navigate('about')">About</a>
+        <a class="text-on-surface-variant hover:text-on-surface text-sm font-semibold py-space-sm transition-colors" data-path="contact" href="#contact" onclick="VelocityApp.navigate('contact')">Private Desk</a>
+      </nav>
+
+      <!-- Utility Actions -->
+      <div class="flex items-center gap-space-sm sm:gap-space-md">
+        <!-- Quick Search Palette Button -->
+        <button class="p-2 sm:p-space-sm rounded-DEFAULT bg-surface-container hover:bg-surface-container-high text-on-surface-variant hover:text-on-surface transition-colors flex items-center gap-2 group" 
+                onclick="VelocityApp.openSearchModal()" 
+                title="Global Search (Ctrl+K)">
+          <span class="material-symbols-outlined block text-xl">search</span>
+          <span class="hidden md:inline-block text-[11px] text-outline font-mono px-1.5 py-0.5 bg-surface-container-lowest rounded">⌘K</span>
+        </button>
+
+        <!-- Vault (Wishlist) Button -->
+        <button class="relative p-2 sm:p-space-sm rounded-DEFAULT bg-surface-container hover:bg-surface-container-high text-on-surface-variant hover:text-on-surface transition-colors" 
+                onclick="VelocityApp.openVaultDrawer()" 
+                title="Open Private Vault">
+          <span class="material-symbols-outlined block text-xl">favorite</span>
+          <span class="absolute -top-1 -right-1 text-[10px] bg-primary text-on-primary w-4 h-4 rounded-full flex items-center justify-center font-bold" id="header-vault-badge">2</span>
+        </button>
+
+        <!-- Book Test Drive Button -->
+        <button class="hidden sm:inline-flex items-center justify-center px-space-md lg:px-space-lg py-2 rounded-DEFAULT bg-primary-container text-on-primary-container text-xs uppercase tracking-widest font-bold hover:bg-primary transition-all gold-glow"
+                onclick="VelocityApp.openTestDriveModal('ferrari-296-gtb')">
+          Book Test Drive
+        </button>
+
+        <!-- Sovereign Collector Profile Avatar -->
+        <div class="relative group cursor-pointer">
+          <div class="p-0.5 rounded-full bg-primary-container/40 hover:bg-primary transition-all">
+            <img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuClgyik0Tcw0JSF07e3jQgEmlYxEkmNYkES9ufZavVEFEVe7TlX4-CJNAo1oDc3UV26Kl9yTwLz4ku8rz5jJZvKGLZ8qo4IazQBUphIDsoXyvV3lGxVMvr_QoNY7Zm212WJyQOR7dPeR8qqoYmrAFOBR3Z_TWxFcvzprsekkxdu3tcRSAt35LoaL7yjwpfdGZLO6Velcor9pEp9dQOwz0rMukJBoY1Oz_rV8LvgwX8"/>
+          </div>
+          <!-- Profile Quick Flyout -->
+          <div class="absolute right-0 top-10 w-64 bg-surface-container-lowest p-space-md rounded-DEFAULT border border-white/10 shadow-2xl opacity-0 pointer-events-none group-hover:opacity-100 group-hover:pointer-events-auto transition-all z-50">
+            <div class="flex flex-col pb-2 border-b border-white/5">
+              <span class="text-xs uppercase text-primary font-bold tracking-widest">Sovereign Patron</span>
+              <span class="text-sm font-bold text-on-surface">Rajeshwar V. Rao</span>
+              <span class="text-[11px] text-outline">Bonded Vault ID: VM-BLR-094</span>
+            </div>
+            <div class="flex flex-col gap-1 pt-2 text-xs">
+              <a href="#inventory" class="py-1 text-on-surface-variant hover:text-primary transition-colors flex items-center justify-between">
+                <span>Atelier Allocations</span>
+                <span class="text-[10px] text-outline font-mono">10 Available</span>
+              </a>
+              <button onclick="VelocityApp.openVaultDrawer()" class="py-1 text-left text-on-surface-variant hover:text-primary transition-colors flex items-center justify-between">
+                <span>Private Vault</span>
+                <span class="text-[10px] text-primary font-bold" id="profile-vault-count">2 Saved</span>
+              </button>
+              <a href="#compare" class="py-1 text-on-surface-variant hover:text-primary transition-colors flex items-center justify-between">
+                <span>Comparison Bench</span>
+                <span class="text-[10px] text-outline font-mono">3 Active</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Mobile Hamburger Button -->
+        <button class="xl:hidden p-2 rounded-DEFAULT bg-surface-container text-on-surface" 
+                onclick="document.getElementById('mobile-menu').classList.toggle('hidden')" 
+                title="Toggle Menu">
+          <span class="material-symbols-outlined text-2xl">menu</span>
+        </button>
+
+      </div>
+    </div>
+
+    <!-- Mobile Drawer Navigation -->
+    <div class="hidden xl:hidden bg-surface-container-low border-b border-white/10 px-space-md py-space-md flex flex-col gap-space-sm" id="mobile-menu">
+      <a class="py-2 text-sm font-semibold text-primary" href="#home" onclick="document.getElementById('mobile-menu').classList.add('hidden')">Home</a>
+      <a class="py-2 text-sm font-semibold text-on-surface" href="#inventory" onclick="document.getElementById('mobile-menu').classList.add('hidden')">Explore Cars (10)</a>
+      <a class="py-2 text-sm font-semibold text-on-surface" href="#categories" onclick="document.getElementById('mobile-menu').classList.add('hidden')">Categories</a>
+      <a class="py-2 text-sm font-semibold text-on-surface" href="#compare" onclick="document.getElementById('mobile-menu').classList.add('hidden')">Comparative Matrix</a>
+      <a class="py-2 text-sm font-semibold text-on-surface" href="#about" onclick="document.getElementById('mobile-menu').classList.add('hidden')">About Velocity Atelier</a>
+      <a class="py-2 text-sm font-semibold text-on-surface" href="#contact" onclick="document.getElementById('mobile-menu').classList.add('hidden')">Private Concierge Desk</a>
+      <button class="w-full py-2.5 rounded-DEFAULT bg-primary text-on-primary text-xs uppercase tracking-widest font-bold mt-2" onclick="VelocityApp.openTestDriveModal('ferrari-296-gtb'); document.getElementById('mobile-menu').classList.add('hidden')">
+        Book Private Test Drive
+      </button>
+    </div>
+  </header>
+
+  <!-- ================= MAIN CONTENT VIEWS WRAPPER ================= -->
+  <main class="w-full pt-20 flex-1 flex flex-col">
+
+    <!-- ================= VIEW 1: HOME ================= -->
+    <div class="view-section flex flex-col w-full" id="view-home">
+      <!-- HERO SECTION -->
+      <section class="relative w-full overflow-hidden bg-surface-container-lowest min-h-[640px] lg:min-h-[720px] flex items-center">
+        <div class="absolute inset-0 w-full h-full bg-cover bg-center mix-blend-luminosity opacity-40 scale-105 transition-transform duration-1000 ease-out" 
+             style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDXq8-1Kyyg9vLp17FxvSOufRs-U3t8EvhwLx6iJC3-nEUnkCdhiLWj46-nCGBfC9BTcYjesTD-2MNsy8yWLd1stAdZUphI4c4wQo1j9nXZGHthl2WBP9VWU1CbUBrwE6NlkX3qmtH9tbSW6oTsgYYJOzF5Optin3BBlF82pzXlBqQOzuiB-WQTOoTzTz7ju68puJwnw6NUV3tkCxqZmSUm5dY0Gapdo0wM_g9_ru0');">
+        </div>
+        <div class="absolute inset-0 bg-gradient-to-t from-surface via-surface/80 to-surface-container-lowest/85"></div>
+        <div class="absolute -top-32 right-1/4 w-96 h-96 rounded-full bg-primary/10 blur-[120px] pointer-events-none"></div>
+
+        <div class="relative w-full px-space-md sm:px-space-xl pt-20 pb-space-xl flex flex-col items-center text-center max-w-7xl mx-auto z-10">
+          <div class="inline-flex items-center gap-space-sm px-space-md py-1.5 rounded-full bg-surface-container-high/80 backdrop-blur-md shadow-sm mb-space-lg border border-primary/20">
+            <span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+            <span class="text-xs text-primary tracking-widest uppercase font-bold">Atelier Collection • Edition MMXXV</span>
+          </div>
+
+          <h1 class="font-display text-4xl sm:text-6xl lg:text-7xl uppercase tracking-tight text-on-surface max-w-5xl font-extrabold leading-none">
+            Drive Your Dream. <br/>
+            <span class="bg-gradient-to-r from-primary via-tertiary to-primary-fixed-dim bg-clip-text text-transparent">
+              Define Your Journey.
+            </span>
+          </h1>
+
+          <p class="text-base sm:text-lg text-on-surface-variant max-w-2xl mt-space-md font-normal leading-relaxed">
+            Discover exceptional automobiles crafted for extraordinary experiences. Handcrafted precision, electrified exhilaration, and certified heritage for discerning international patrons.
+          </p>
+
+          <div class="flex flex-wrap items-center justify-center gap-space-md mt-space-xl">
+            <a class="inline-flex items-center gap-space-sm px-space-xl py-3.5 rounded-DEFAULT bg-primary text-on-primary text-xs uppercase tracking-widest font-bold hover:bg-primary-fixed shadow-xl transition-all duration-300 gold-glow" 
+               href="#inventory" onclick="VelocityApp.navigate('inventory')">
+              <span>Explore Collection</span>
+              <span class="material-symbols-outlined text-base">arrow_forward</span>
+            </a>
+            <button class="inline-flex items-center gap-space-sm px-space-xl py-3.5 rounded-DEFAULT bg-surface-container/80 backdrop-blur-md text-on-surface text-xs uppercase tracking-widest font-bold hover:bg-surface-container-high transition-all duration-300 border border-white/10" 
+                    onclick="VelocityApp.openTestDriveModal('ferrari-296-gtb')">
+              <span class="material-symbols-outlined text-base text-primary">speed</span>
+              <span>Book Private Test Drive</span>
+            </button>
+          </div>
+
+          <!-- Quick Telemetry Metric Bar -->
+          <div class="w-full grid grid-cols-2 md:grid-cols-4 gap-space-md mt-space-xl pt-space-lg bg-surface-container-low/70 backdrop-blur-lg rounded-xl p-space-lg border border-white/5 shadow-2xl">
+            <div class="flex flex-col items-center text-center p-space-xs">
+              <span class="font-display text-2xl sm:text-3xl text-primary font-bold">100%</span>
+              <span class="text-xs text-on-surface-variant uppercase tracking-wider mt-1">Verified Provenance & Dyno</span>
+            </div>
+            <div class="flex flex-col items-center text-center p-space-xs">
+              <span class="font-display text-2xl sm:text-3xl text-on-surface font-bold">₹0 Down</span>
+              <span class="text-xs text-on-surface-variant uppercase tracking-wider mt-1">Structured Atelier Financing</span>
+            </div>
+            <div class="flex flex-col items-center text-center p-space-xs">
+              <span class="font-display text-2xl sm:text-3xl text-on-surface font-bold">48 Hours</span>
+              <span class="text-xs text-on-surface-variant uppercase tracking-wider mt-1">White-Glove Bonded Dispatch</span>
+            </div>
+            <div class="flex flex-col items-center text-center p-space-xs">
+              <span class="font-display text-2xl sm:text-3xl text-primary font-bold">4 Ateliers</span>
+              <span class="text-xs text-on-surface-variant uppercase tracking-wider mt-1">Mumbai • Delhi • BLR • Dubai</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- QUICK SEARCH DOCK -->
+      <section class="w-full px-space-md sm:px-space-xl -mt-8 relative z-20 max-w-7xl mx-auto" id="test-drive-dock">
+        <div class="bg-surface-container/95 backdrop-blur-xl p-space-lg rounded-xl shadow-2xl border border-white/10 flex flex-col lg:flex-row items-stretch gap-space-md">
+          <div class="flex-1 grid grid-cols-1 sm:grid-cols-3 gap-space-md">
+            
+            <!-- Silhouette Selector -->
+            <div class="flex flex-col gap-1.5">
+              <label class="text-[11px] text-outline uppercase tracking-wider font-bold">Aero Architecture</label>
+              <div class="relative">
+                <select class="w-full bg-surface-container-lowest text-on-surface text-sm py-3 px-space-md rounded-DEFAULT border border-white/5 focus:outline-none focus:border-primary transition-colors cursor-pointer"
+                        id="hero-filter-category">
+                  <option value="all">All Silhouettes</option>
+                  <option value="supercar">Supercars & Track (6)</option>
+                  <option value="suv">Ultra-Luxury SUVs (1)</option>
+                  <option value="sedan">Grand Tourer & Saloon (2)</option>
+                  <option value="ev">Electrified Hyper-EV (1)</option>
+                </select>
+                <span class="material-symbols-outlined absolute right-3 top-3 text-outline pointer-events-none text-sm">unfold_more</span>
+              </div>
+            </div>
+
+            <!-- Marque Selector -->
+            <div class="flex flex-col gap-1.5">
+              <label class="text-[11px] text-outline uppercase tracking-wider font-bold">Heritage Marque</label>
+              <div class="relative">
+                <select class="w-full bg-surface-container-lowest text-on-surface text-sm py-3 px-space-md rounded-DEFAULT border border-white/5 focus:outline-none focus:border-primary transition-colors cursor-pointer"
+                        id="hero-filter-marque">
+                  <option value="all">Every Atelier House</option>
+                  <option value="Ferrari">Ferrari Maranello</option>
+                  <option value="Porsche">Porsche Stuttgart</option>
+                  <option value="Lamborghini">Lamborghini Sant'Agata</option>
+                  <option value="McLaren">McLaren Woking</option>
+                  <option value="Aston Martin">Aston Martin Gaydon</option>
+                  <option value="Rolls-Royce">Rolls-Royce Goodwood</option>
+                  <option value="Bentley">Bentley Crewe</option>
+                  <option value="Maserati">Maserati Modena</option>
+                </select>
+                <span class="material-symbols-outlined absolute right-3 top-3 text-outline pointer-events-none text-sm">unfold_more</span>
+              </div>
+            </div>
+
+            <!-- Price Range -->
+            <div class="flex flex-col gap-1.5 justify-center">
+              <div class="flex justify-between items-center">
+                <label class="text-[11px] text-outline uppercase tracking-wider font-bold">Ceiling Allocation</label>
+                <span class="text-xs text-primary font-bold font-mono" id="hero-price-display">₹ 8.50 Cr</span>
+              </div>
+              <div class="py-2 flex items-center">
+                <input class="w-full accent-primary bg-surface-container-lowest h-1.5 rounded-lg cursor-pointer" 
+                       id="hero-price-range" max="12" min="1.5" step="0.25" type="range" value="8.5"
+                       oninput="document.getElementById('hero-price-display').innerText = '₹ ' + parseFloat(this.value).toFixed(2) + ' Cr'"/>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Dock Submit Action -->
+          <div class="flex items-end">
+            <button class="w-full lg:w-auto px-space-xl py-3.5 rounded-DEFAULT bg-primary hover:bg-primary-fixed text-on-primary text-xs uppercase tracking-widest font-bold transition-all shadow-lg flex items-center justify-center gap-2 whitespace-nowrap gold-glow"
+                    onclick="
+                      const cat = document.getElementById('hero-filter-category').value;
+                      const mrq = document.getElementById('hero-filter-marque').value;
+                      const prc = document.getElementById('hero-price-range').value;
+                      VelocityApp.setFilterCategory(cat);
+                      if (mrq !== 'all') VelocityApp.setFilterMarque(mrq, true);
+                      VelocityApp.setFilterPrice(prc);
+                      VelocityApp.navigate('inventory');
+                    ">
+              <span class="material-symbols-outlined text-base">search</span>
+              <span>Inspect Allocations</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- SHOWROOM SECTION -->
+      <section class="w-full px-space-md sm:px-space-xl py-space-xl max-w-7xl mx-auto mt-space-lg" id="showroom">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md mb-space-xl">
+          <div>
+            <div class="flex items-center gap-1.5 text-primary text-xs uppercase tracking-widest font-bold mb-1">
+              <span class="material-symbols-outlined text-sm">verified</span>
+              <span>Curated Flagship Inventory</span>
+            </div>
+            <h2 class="font-display text-3xl sm:text-4xl text-on-surface uppercase font-bold">Iconic Engineering Masterpieces</h2>
+            <p class="text-sm text-on-surface-variant mt-1">Verified provenance, dyno-tested telemetry, and bespoke concierge readiness.</p>
+          </div>
+          <div class="flex items-center gap-2">
+            <button class="px-space-md py-2 rounded-DEFAULT bg-primary text-on-primary text-xs uppercase tracking-wider font-bold" onclick="VelocityApp.navigate('inventory')">View All (10)</button>
+            <button class="px-space-md py-2 rounded-DEFAULT bg-surface-container-high text-on-surface-variant hover:text-on-surface text-xs uppercase tracking-wider" onclick="VelocityApp.filterByCategory('supercar')">Supercars</button>
+            <button class="px-space-md py-2 rounded-DEFAULT bg-surface-container-high text-on-surface-variant hover:text-on-surface text-xs uppercase tracking-wider" onclick="VelocityApp.filterByCategory('ev')">Electrified</button>
+          </div>
+        </div>
+
+        <!-- Vehicles Showcase Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-space-lg" id="home-showroom-grid">
+          <!-- Dynamically populated by VelocityApp.renderHomeShowroom() -->
+        </div>
+
+        <div class="flex justify-center mt-space-xl">
+          <a class="inline-flex items-center gap-space-sm px-space-xl py-3 rounded-DEFAULT bg-surface-container-high hover:bg-surface-variant text-primary text-xs uppercase tracking-widest font-bold transition-all border border-primary/20 hover:border-primary"
+             href="#inventory" onclick="VelocityApp.navigate('inventory')">
+            <span>Explore Complete Atelier Matrix (10 Vehicles)</span>
+            <span class="material-symbols-outlined text-base">arrow_forward</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- CLASS DISTINCTION & CATEGORIES TEASER -->
+      <section class="w-full px-space-md sm:px-space-xl py-space-xl bg-surface-container-low max-w-7xl mx-auto rounded-xl my-space-lg border border-white/5 shadow-inner">
+        <div class="flex flex-col items-center text-center mb-space-xl">
+          <span class="text-xs text-primary uppercase tracking-widest font-bold">Class Distinction</span>
+          <h2 class="font-display text-3xl sm:text-4xl text-on-surface uppercase font-bold mt-1">Four Disciplines of Velocity</h2>
+          <p class="text-sm text-on-surface-variant max-w-xl mt-1">Precision engineered silhouettes for circuit supremacy, grand continental touring, and electrified serenity.</p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-space-md">
+          
+          <!-- Category 1 -->
+          <div class="group p-space-lg rounded-DEFAULT bg-surface-container hover:bg-surface-container-high border border-white/5 hover:border-primary/50 transition-all cursor-pointer flex flex-col justify-between"
+               onclick="VelocityApp.filterByCategory('supercar')">
+            <div>
+              <span class="material-symbols-outlined text-3xl text-primary mb-2">sports_score</span>
+              <h3 class="font-display text-lg text-on-surface font-bold uppercase">Supercars & Track</h3>
+              <p class="text-xs text-on-surface-variant mt-1">Lightweight carbon tubs, downforce aero wings, and high-revving naturally aspirated engines.</p>
+            </div>
+            <div class="flex items-center justify-between pt-space-md mt-space-md border-t border-white/5">
+              <span class="text-[10px] uppercase text-outline font-mono">6 Allocations</span>
+              <span class="material-symbols-outlined text-sm text-primary group-hover:translate-x-1 transition-transform">arrow_forward</span>
+            </div>
+          </div>
+
+          <!-- Category 2 -->
+          <div class="group p-space-lg rounded-DEFAULT bg-surface-container hover:bg-surface-container-high border border-white/5 hover:border-primary/50 transition-all cursor-pointer flex flex-col justify-between"
+               onclick="VelocityApp.filterByCategory('sedan')">
+            <div>
+              <span class="material-symbols-outlined text-3xl text-primary mb-2">airline_seat_recline_extra</span>
+              <h3 class="font-display text-lg text-on-surface font-bold uppercase">Grand Tourers</h3>
+              <p class="text-xs text-on-surface-variant mt-1">V12 twin-turbo engines, hand-stitched semi-aniline leather, and intercontinental high speed.</p>
+            </div>
+            <div class="flex items-center justify-between pt-space-md mt-space-md border-t border-white/5">
+              <span class="text-[10px] uppercase text-outline font-mono">2 Allocations</span>
+              <span class="material-symbols-outlined text-sm text-primary group-hover:translate-x-1 transition-transform">arrow_forward</span>
+            </div>
+          </div>
+
+          <!-- Category 3 -->
+          <div class="group p-space-lg rounded-DEFAULT bg-surface-container hover:bg-surface-container-high border border-white/5 hover:border-primary/50 transition-all cursor-pointer flex flex-col justify-between"
+               onclick="VelocityApp.filterByCategory('suv')">
+            <div>
+              <span class="material-symbols-outlined text-3xl text-primary mb-2">terrain</span>
+              <h3 class="font-display text-lg text-on-surface font-bold uppercase">Performance SUVs</h3>
+              <p class="text-xs text-on-surface-variant mt-1">Aston Martin DBX707 and super-SUVs with 48V active anti-roll and sports car telemetry.</p>
+            </div>
+            <div class="flex items-center justify-between pt-space-md mt-space-md border-t border-white/5">
+              <span class="text-[10px] uppercase text-outline font-mono">1 Allocation</span>
+              <span class="material-symbols-outlined text-sm text-primary group-hover:translate-x-1 transition-transform">arrow_forward</span>
+            </div>
+          </div>
+
+          <!-- Category 4 -->
+          <div class="group p-space-lg rounded-DEFAULT bg-surface-container hover:bg-surface-container-high border border-white/5 hover:border-primary/50 transition-all cursor-pointer flex flex-col justify-between"
+               onclick="VelocityApp.filterByCategory('ev')">
+            <div>
+              <span class="material-symbols-outlined text-3xl text-primary mb-2">electric_bolt</span>
+              <h3 class="font-display text-lg text-on-surface font-bold uppercase">Electrified Hyper-EV</h3>
+              <p class="text-xs text-on-surface-variant mt-1">Whisper-quiet electric propulsion, instant torque, and Starlight interior architecture.</p>
+            </div>
+            <div class="flex items-center justify-between pt-space-md mt-space-md border-t border-white/5">
+              <span class="text-[10px] uppercase text-outline font-mono">1 Allocation</span>
+              <span class="material-symbols-outlined text-sm text-primary group-hover:translate-x-1 transition-transform">arrow_forward</span>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- INTERACTIVE ATELIER FINANCE CALCULATOR -->
+      <section class="w-full px-space-md sm:px-space-xl py-space-xl max-w-7xl mx-auto">
+        <div class="bg-surface-container rounded-xl p-space-lg sm:p-space-xl border border-white/10 shadow-2xl grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-center">
+          
+          <div class="lg:col-span-5 flex flex-col gap-space-md">
+            <span class="text-xs text-primary uppercase tracking-widest font-bold">Atelier Private Financial Desk</span>
+            <h2 class="font-display text-3xl sm:text-4xl text-on-surface uppercase font-bold leading-tight">Tailored Capital Architecture</h2>
+            <p class="text-sm text-on-surface-variant leading-relaxed">
+              We orchestrate bespoke, tax-efficient financial structures for sovereign collectors. From single bullet facility maturities to corporate lease transfers with zero upfront allocation penalties.
+            </p>
+            <div class="flex flex-col gap-2 pt-2 border-t border-white/5 text-xs text-outline">
+              <div class="flex items-center gap-2">
+                <span class="material-symbols-outlined text-primary text-base">verified</span>
+                <span>Tier-1 Bonded Banking Partnerships (Swiss, UAE, Indian HNIs)</span>
+              </div>
+              <div class="flex items-center gap-2">
+                <span class="material-symbols-outlined text-primary text-base">verified</span>
+                <span>Confidential Non-Disclosure Agreement Guaranteed</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7 bg-surface-container-lowest p-space-lg rounded-xl border border-white/5 shadow-inner flex flex-col gap-space-md">
+            <!-- Principal Slider -->
+            <div class="flex flex-col gap-1">
+              <div class="flex justify-between items-center text-xs">
+                <span class="text-outline uppercase font-bold">Vehicle Capital Allocation</span>
+                <span class="text-primary font-bold font-mono text-sm" id="principal-display">₹ 5.40 Cr</span>
+              </div>
+              <input class="w-full accent-primary bg-surface-container h-1.5 rounded cursor-pointer" 
+                     id="emi-principal" max="12.0" min="1.0" step="0.25" type="range" value="5.4"/>
+            </div>
+
+            <!-- Downpayment Slider -->
+            <div class="flex flex-col gap-1">
+              <div class="flex justify-between items-center text-xs">
+                <span class="text-outline uppercase font-bold">Initial Atelier Deposit (Down Payment)</span>
+                <span class="text-on-surface font-bold font-mono text-sm" id="down-display">30% (₹ 1.62 Cr)</span>
+              </div>
+              <input class="w-full accent-primary bg-surface-container h-1.5 rounded cursor-pointer" 
+                     id="down-pct" max="75" min="15" step="5" type="range" value="30"/>
+            </div>
+
+            <!-- Tenure Buttons -->
+            <div class="flex flex-col gap-1.5">
+              <span class="text-xs text-outline uppercase font-bold">Amortization Tenure</span>
+              <div class="grid grid-cols-4 gap-2">
+                <button class="tenure-btn py-2 text-center rounded-DEFAULT bg-surface-container-high text-on-surface text-xs uppercase font-semibold transition-colors" data-tenure="24">24 Mo</button>
+                <button class="tenure-btn py-2 text-center rounded-DEFAULT bg-surface-container-high text-on-surface text-xs uppercase font-semibold transition-colors" data-tenure="36">36 Mo</button>
+                <button class="tenure-btn py-2 text-center rounded-DEFAULT bg-primary text-on-primary font-bold text-xs uppercase transition-colors" data-tenure="48">48 Mo</button>
+                <button class="tenure-btn py-2 text-center rounded-DEFAULT bg-surface-container-high text-on-surface text-xs uppercase font-semibold transition-colors" data-tenure="60">60 Mo</button>
+              </div>
+            </div>
+
+            <!-- Calculated Output Telemetry -->
+            <div class="p-space-md bg-surface-container rounded-DEFAULT border border-white/5 flex flex-col gap-3 mt-2">
+              <div class="flex items-center justify-between">
+                <div>
+                  <span class="text-[11px] text-outline uppercase tracking-wider block">Estimated Structured Outlay</span>
+                  <span class="font-display text-2xl text-primary font-bold" id="monthly-emi">₹ 9,35,420 / mo</span>
+                </div>
+                <div class="text-right">
+                  <span class="text-[11px] text-outline uppercase tracking-wider block">Total Interest Charge</span>
+                  <span class="text-sm font-bold text-on-surface font-mono" id="total-interest">₹ 71,10,160</span>
+                </div>
+              </div>
+
+              <!-- Principal vs Interest Breakdown Visual Bar -->
+              <div>
+                <div class="flex justify-between text-[10px] text-outline uppercase mb-1">
+                  <span>Principal Facility</span>
+                  <span>Finance Charge</span>
+                </div>
+                <div class="w-full h-2 bg-surface-variant rounded-full overflow-hidden flex">
+                  <div class="bg-primary h-full transition-all duration-300" id="emi-ratio-bar" style="width: 82%;"></div>
+                  <div class="bg-primary/30 h-full flex-1"></div>
+                </div>
+              </div>
+            </div>
+
+            <button class="w-full py-3 rounded-DEFAULT bg-primary text-on-primary text-xs uppercase tracking-widest font-bold hover:bg-primary-fixed transition-colors shadow-lg gold-glow"
+                    onclick="VelocityApp.openTestDriveModal('ferrari-296-gtb')">
+              Request Confidential Financial Pre-Approval
+            </button>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- PATRON REVIEWS & TESTIMONIALS -->
+      <section class="w-full px-space-md sm:px-space-xl py-space-xl max-w-7xl mx-auto">
+        <div class="flex flex-col items-center text-center mb-space-xl">
+          <span class="text-xs text-primary uppercase tracking-widest font-bold">Patron Ledger</span>
+          <h2 class="font-display text-3xl sm:text-4xl text-on-surface uppercase font-bold mt-1">Endorsed by Discerning Connoisseurs</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-space-lg">
+          
+          <div class="p-space-lg bg-surface-container rounded-xl border border-white/5 shadow-md flex flex-col justify-between">
+            <div>
+              <div class="flex gap-1 text-primary mb-2">
+                <span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+                <span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+                <span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+                <span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+                <span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+              </div>
+              <p class="text-sm text-on-surface-variant italic">
+                "The discretion and white-glove logistics for my 296 GTB were peerless. From dyno verification to direct enclosed airfreight into Delhi Aerocity, it felt like an ultra-exclusive private atelier."
+              </p>
+            </div>
+            <div class="flex items-center gap-3 pt-space-md mt-space-md border-t border-white/5">
+              <div class="w-10 h-10 rounded-full overflow-hidden bg-surface-container-high">
+                <img class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDF0_MatureGentleman_European" alt="Lord Henry M."/>
+              </div>
+              <div>
+                <span class="text-sm font-bold text-on-surface block">Lord Henry M.</span>
+                <span class="text-[10px] text-outline uppercase font-mono">Automotive Patron, Geneva / Dubai</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="p-space-lg bg-surface-container rounded-xl border border-white/5 shadow-md flex flex-col justify-between">
+            <div>
+              <div class="flex gap-1 text-primary mb-2">
+                <span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+                <span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+                <span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+                <span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+                <span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+              </div>
+              <p class="text-sm text-on-surface-variant italic">
+                "Acquiring my 992 GT3 RS Weissach through Velocity eliminated months of waitlists. Their mechanical inspection dossier gave me absolute confidence on the track."
+              </p>
+            </div>
+            <div class="flex items-center gap-3 pt-space-md mt-space-md border-t border-white/5">
+              <div class="w-10 h-10 rounded-full overflow-hidden bg-surface-container-high">
+                <img class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuFemaleTechFounder" alt="Ananya S."/>
+              </div>
+              <div>
+                <span class="text-sm font-bold text-on-surface block">Ananya S.</span>
+                <span class="text-[10px] text-outline uppercase font-mono">Founding Partner, Mumbai BKC</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="p-space-lg bg-surface-container rounded-xl border border-white/5 shadow-md flex flex-col justify-between">
+            <div>
+              <div class="flex gap-1 text-primary mb-2">
+                <span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+                <span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+                <span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+                <span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+                <span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+              </div>
+              <p class="text-sm text-on-surface-variant italic">
+                "The mechanical telemetry matrix was 80 pages long with cylinder compression figures and telemetry heatmaps. Truly the highest echelon of hypercar stewardship in the subcontinent."
+              </p>
+            </div>
+            <div class="flex items-center gap-3 pt-space-md mt-space-md border-t border-white/5">
+              <div class="w-10 h-10 rounded-full overflow-hidden bg-surface-container-high">
+                <img class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDVNqNyBeAJatejcttbEof37JmjrDofzdCL-tXdiIWDN207Q4XdhvrXFvntlJLac44pogjZRvAdkaQV6plIF6Blbyt85G_RAJ4uNjT3Jl7Ey5kPHT41mBBttnywWG22iChwfqs_NYpSo7DoMkJ-OGqOZmzRaVFCcM4keQ0cMwJAsMzazr_hUtRT1mYrZM8w-bbmXwfdhKEWzYykFbenAcoot1dmejhOlO831OWAk8A" alt="Rajeshwar V. Rao"/>
+              </div>
+              <div>
+                <span class="text-sm font-bold text-on-surface block">Rajeshwar V. Rao</span>
+                <span class="text-[10px] text-outline uppercase font-mono">Heritage Car Trustee, Bengaluru</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- SYNDICATE VIP NEWSLETTER DISPATCH -->
+      <section class="w-full px-space-md sm:px-space-xl py-space-xl bg-surface-container-lowest max-w-7xl mx-auto rounded-xl my-space-lg shadow-2xl relative overflow-hidden border border-white/5">
+        <div class="absolute -left-20 -top-20 w-80 h-80 rounded-full bg-primary/10 blur-[90px] pointer-events-none"></div>
+        <div class="relative z-10 flex flex-col md:flex-row items-center justify-between gap-space-xl">
+          <div class="max-w-xl">
+            <span class="text-xs text-primary uppercase tracking-widest font-bold">Confidential Dispatch</span>
+            <h2 class="font-display text-2xl sm:text-3xl text-on-surface mt-1 font-bold">Join The Velocity Syndicate</h2>
+            <p class="text-sm text-on-surface-variant mt-2 leading-relaxed">
+              Receive privileged notice on off-market consignments, homologation specials, and direct allocation slots before public release.
+            </p>
+          </div>
+          <div class="w-full md:w-auto flex-1 max-w-md">
+            <form class="flex flex-col gap-2" onsubmit="event.preventDefault(); document.getElementById('syndicate-confirm').classList.remove('hidden'); if(window.velocitySound) window.velocitySound.playGoldChime();">
+              <div class="flex items-center rounded-DEFAULT bg-surface-container p-1 border border-white/10">
+                <input class="bg-transparent px-space-md py-2.5 text-xs text-on-surface placeholder:text-outline focus:outline-none w-full uppercase font-mono" 
+                       placeholder="ENTER CLIENT PRIVILEGED EMAIL" required="" type="email"/>
+                <button class="px-space-lg py-2.5 rounded-DEFAULT bg-primary hover:bg-primary-fixed text-on-primary text-xs uppercase tracking-wider whitespace-nowrap transition-colors font-bold" type="submit">
+                  Request Invite
+                </button>
+              </div>
+              <p class="hidden text-primary text-xs mt-1 font-semibold" id="syndicate-confirm">
+                ✓ Access cipher requested. An Atelier Private Liaison will contact you.
+              </p>
+              <span class="text-[10px] text-outline">
+                Guaranteed NDAs adhered to. Zero spam, strictly confidential automotive bulletins.
+              </span>
+            </form>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ================= VIEW 2: INVENTORY ================= -->
+    <div class="view-section hidden flex flex-col w-full" id="view-inventory">
+      <!-- Inventory Header Banner -->
+      <div class="w-full bg-surface-container-lowest py-space-lg border-b border-white/5 relative overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-r from-primary/5 via-transparent to-primary/5 pointer-events-none"></div>
+        <div class="w-full px-space-md sm:px-space-xl mx-auto flex flex-col gap-1 relative z-10 max-w-7xl">
+          <div class="flex items-center gap-1.5 text-outline text-xs uppercase tracking-widest">
+            <a class="hover:text-primary transition-colors cursor-pointer" onclick="VelocityApp.navigate('home')">Atelier</a>
+            <span class="material-symbols-outlined text-xs">chevron_right</span>
+            <span class="text-primary font-bold">Current Inventory</span>
+            <span class="material-symbols-outlined text-xs">chevron_right</span>
+            <span class="text-on-surface-variant">Allocations 2024–2025</span>
+          </div>
+          <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-space-md mt-1">
+            <div>
+              <h1 class="font-display text-3xl sm:text-5xl uppercase font-extrabold text-on-surface tracking-tight">The Velocity Atelier</h1>
+              <p class="text-sm text-on-surface-variant max-w-3xl mt-1">
+                Explore 10 certified exotics, bespoke hypercars, luxury performance SUVs, and electrified grand tourers available for immediate bonded delivery.
+              </p>
+            </div>
+            <div class="flex items-center gap-space-md bg-surface-container-high/80 p-space-sm rounded-DEFAULT backdrop-blur-md border border-white/5 shadow-lg">
+              <div class="flex flex-col px-2">
+                <span class="text-[10px] uppercase text-outline font-bold">Atelier Status</span>
+                <span class="text-xs text-primary flex items-center gap-1 font-bold">
+                  <span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+                  Live Telemetry Sync
+                </span>
+              </div>
+              <div class="w-px h-6 bg-surface-variant"></div>
+              <div class="flex flex-col px-2">
+                <span class="text-[10px] uppercase text-outline font-bold">Bonded Cities</span>
+                <span class="text-xs text-on-surface font-semibold">Mumbai • Delhi • BLR • DXB</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Main Inventory Canvas -->
+      <div class="w-full px-space-md sm:px-space-xl mx-auto py-space-lg max-w-7xl">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg">
+          
+          <!-- Filter Matrix Sidebar (3 Cols) -->
+          <aside class="lg:col-span-3 flex flex-col gap-space-md">
+            <div class="bg-surface-container-low rounded-DEFAULT p-space-md border border-white/5 shadow-xl flex flex-col gap-space-md sticky top-28">
+              
+              <div class="flex items-center justify-between pb-2 border-b border-white/5">
+                <div class="flex items-center gap-1.5">
+                  <span class="material-symbols-outlined text-primary text-lg">tune</span>
+                  <span class="text-xs uppercase tracking-wider text-on-surface font-bold">Filter Matrix</span>
+                </div>
+                <button class="text-[11px] uppercase tracking-wider text-outline hover:text-primary transition-colors flex items-center gap-1"
+                        onclick="VelocityApp.resetFilters()">
+                  <span class="material-symbols-outlined text-xs">restart_alt</span> Reset
+                </button>
+              </div>
+
+              <!-- Price Slider -->
+              <div class="flex flex-col gap-1.5 bg-surface-container p-space-sm rounded-DEFAULT">
+                <div class="flex items-center justify-between text-xs">
+                  <span class="text-[11px] uppercase tracking-wider text-outline font-bold">Capital Bracket</span>
+                  <span class="text-primary font-bold font-mono" id="price-readout">₹ 75L - ₹ 12.00 Cr</span>
+                </div>
+                <input class="w-full accent-primary bg-surface-variant cursor-pointer h-1.5 rounded-DEFAULT" 
+                       id="price-slider" max="1200" min="75" type="range" value="1200"
+                       oninput="VelocityApp.setFilterPrice(this.value / 100)"/>
+                
+                <div class="grid grid-cols-2 gap-1 mt-1">
+                  <button class="px-1.5 py-1 text-center rounded-DEFAULT bg-surface-container-high text-on-surface-variant hover:text-primary text-[10px] uppercase font-bold"
+                          onclick="VelocityApp.setFilterPrice(4.85)">Under ₹ 5 Cr</button>
+                  <button class="px-1.5 py-1 text-center rounded-DEFAULT bg-surface-container-high text-on-surface-variant hover:text-primary text-[10px] uppercase font-bold"
+                          onclick="VelocityApp.setFilterPrice(6.0)">Under ₹ 6 Cr</button>
+                  <button class="px-1.5 py-1 text-center rounded-DEFAULT bg-surface-container-high text-on-surface-variant hover:text-primary text-[10px] uppercase font-bold"
+                          onclick="VelocityApp.setFilterPrice(8.0)">Under ₹ 8 Cr</button>
+                  <button class="px-1.5 py-1 text-center rounded-DEFAULT bg-primary/20 text-primary font-bold text-[10px] uppercase"
+                          onclick="VelocityApp.setFilterPrice(12.0)">₹ 12 Cr (All)</button>
+                </div>
+              </div>
+
+              <!-- Curated Marques -->
+              <div class="flex flex-col gap-1">
+                <span class="text-[11px] uppercase tracking-wider text-outline font-bold mb-1">Curated Marques</span>
+                <div class="flex flex-col gap-1 max-h-52 overflow-y-auto pr-1">
+                  ${['Ferrari', 'Porsche', 'Lamborghini', 'McLaren', 'Aston Martin', 'Rolls-Royce', 'Bentley', 'Maserati'].map(m => `
+                    <label class="flex items-center justify-between p-1.5 rounded-DEFAULT hover:bg-surface-container cursor-pointer transition-colors group text-xs">
+                      <div class="flex items-center gap-2">
+                        <input type="checkbox" class="marque-checkbox accent-primary rounded w-3.5 h-3.5" value="${m}"
+                               onchange="VelocityApp.setFilterMarque('${m}', this.checked)">
+                        <span class="text-on-surface group-hover:text-primary">${m}</span>
+                      </div>
+                      <span class="text-[10px] text-outline font-mono">${m === 'Ferrari' || m === 'Porsche' || m === 'Lamborghini' || m === 'Aston Martin' ? '2' : '1'}</span>
+                    </label>
+                  `).join('')}
+                </div>
+              </div>
+
+              <!-- Aero Architecture Silhouette Filter -->
+              <div class="flex flex-col gap-1 pt-2 border-t border-white/5">
+                <span class="text-[11px] uppercase tracking-wider text-outline font-bold mb-1">Architecture</span>
+                <div class="grid grid-cols-2 gap-1 text-[11px]">
+                  <button class="p-1.5 rounded-DEFAULT bg-surface-container text-on-surface-variant hover:text-primary text-left uppercase" onclick="VelocityApp.setFilterCategory('all')">All (10)</button>
+                  <button class="p-1.5 rounded-DEFAULT bg-surface-container text-on-surface-variant hover:text-primary text-left uppercase" onclick="VelocityApp.setFilterCategory('supercar')">Supercar (6)</button>
+                  <button class="p-1.5 rounded-DEFAULT bg-surface-container text-on-surface-variant hover:text-primary text-left uppercase" onclick="VelocityApp.setFilterCategory('sedan')">GT Saloon (2)</button>
+                  <button class="p-1.5 rounded-DEFAULT bg-surface-container text-on-surface-variant hover:text-primary text-left uppercase" onclick="VelocityApp.setFilterCategory('suv')">SUV (1)</button>
+                  <button class="p-1.5 rounded-DEFAULT bg-surface-container text-on-surface-variant hover:text-primary text-left uppercase" onclick="VelocityApp.setFilterCategory('ev')">Hyper-EV (1)</button>
+                </div>
+              </div>
+
+              <!-- Powertrain Filter -->
+              <div class="flex flex-col gap-1 pt-2 border-t border-white/5">
+                <span class="text-[11px] uppercase tracking-wider text-outline font-bold mb-1">Powertrain</span>
+                <div class="flex flex-col gap-1 text-xs">
+                  <label class="flex items-center gap-2 cursor-pointer text-on-surface-variant hover:text-on-surface">
+                    <input type="radio" name="powertrain" value="all" checked class="accent-primary" onchange="VelocityApp.setFilterPowertrain('all')">
+                    <span>All Powertrains</span>
+                  </label>
+                  <label class="flex items-center gap-2 cursor-pointer text-on-surface-variant hover:text-on-surface">
+                    <input type="radio" name="powertrain" value="combustion" class="accent-primary" onchange="VelocityApp.setFilterPowertrain('combustion')">
+                    <span>Pure Combustion (ICE)</span>
+                  </label>
+                  <label class="flex items-center gap-2 cursor-pointer text-on-surface-variant hover:text-on-surface">
+                    <input type="radio" name="powertrain" value="hybrid" class="accent-primary" onchange="VelocityApp.setFilterPowertrain('hybrid')">
+                    <span>Electrified Hybrid (PHEV)</span>
+                  </label>
+                  <label class="flex items-center gap-2 cursor-pointer text-on-surface-variant hover:text-on-surface">
+                    <input type="radio" name="powertrain" value="electric" class="accent-primary" onchange="VelocityApp.setFilterPowertrain('electric')">
+                    <span>Pure Electric (BEV)</span>
+                  </label>
+                </div>
+              </div>
+
+            </div>
+          </aside>
+
+          <!-- Inventory Results Stage (9 Cols) -->
+          <section class="lg:col-span-9 flex flex-col gap-space-md">
+            
+            <!-- Toolbar -->
+            <div class="bg-surface-container-low p-space-sm rounded-DEFAULT border border-white/5 flex flex-col sm:flex-row items-center justify-between gap-space-sm">
+              <!-- Live Search -->
+              <div class="relative w-full sm:w-72">
+                <span class="material-symbols-outlined absolute left-2.5 top-2.5 text-outline text-lg">search</span>
+                <input class="w-full bg-surface-container-lowest text-xs py-2 pl-9 pr-3 rounded-DEFAULT border border-white/5 text-on-surface placeholder:text-outline focus:outline-none focus:border-primary uppercase font-mono"
+                       id="inventory-search-input"
+                       placeholder="SEARCH MODEL, MARQUE, V8, V12..."
+                       oninput="VelocityApp.setFilterMarque('', false); window.VelocityApp.setSort('featured'); state.filters.search = this.value; VelocityApp.renderInventory();"/>
+              </div>
+
+              <!-- Count & View Controls -->
+              <div class="flex items-center justify-between w-full sm:w-auto gap-space-sm">
+                <span class="text-xs text-outline font-mono" id="inventory-count-display">Viewing 10 Allocations</span>
+                
+                <!-- Sort Dropdown -->
+                <div class="relative">
+                  <select class="bg-surface-container-lowest text-xs py-2 px-2.5 pr-7 rounded-DEFAULT border border-white/5 text-on-surface cursor-pointer focus:outline-none focus:border-primary uppercase font-mono"
+                          onchange="VelocityApp.setSort(this.value)">
+                    <option value="featured">Sort: Atelier Curation</option>
+                    <option value="price-desc">Price: High to Low</option>
+                    <option value="price-asc">Price: Low to High</option>
+                    <option value="power-desc">Horsepower: Highest</option>
+                    <option value="acc-asc">0-100: Fastest</option>
+                    <option value="year-desc">Year: Newest</option>
+                  </select>
+                  <span class="material-symbols-outlined absolute right-1.5 top-2 text-outline pointer-events-none text-sm">unfold_more</span>
+                </div>
+
+                <!-- Grid vs List Toggle -->
+                <div class="flex items-center rounded-DEFAULT bg-surface-container p-0.5 border border-white/5">
+                  <button class="p-1 rounded-DEFAULT text-primary hover:text-on-surface" title="Grid Layout" onclick="VelocityApp.setLayout('grid')">
+                    <span class="material-symbols-outlined text-lg">grid_view</span>
+                  </button>
+                  <button class="p-1 rounded-DEFAULT text-outline hover:text-on-surface" title="Technical List Layout" onclick="VelocityApp.setLayout('list')">
+                    <span class="material-symbols-outlined text-lg">view_list</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Cars Listing Container -->
+            <div id="inventory-list">
+              <!-- Dynamically rendered by VelocityApp.renderInventory() -->
+            </div>
+
+            <!-- Private Mandate Banner -->
+            <div class="bg-gradient-to-r from-surface-container-high via-surface-container-highest to-surface-container-high rounded-DEFAULT p-space-lg flex flex-col sm:flex-row items-center justify-between gap-space-md border border-white/10 shadow-xl mt-space-md">
+              <div>
+                <span class="text-primary text-[10px] uppercase font-bold tracking-widest flex items-center gap-1">
+                  <span class="material-symbols-outlined text-sm">support_agent</span>
+                  Private Client Acquisition Desk
+                </span>
+                <h3 class="font-display text-xl text-on-surface uppercase font-bold mt-0.5">Seeking an Off-Market Allocation?</h3>
+                <p class="text-xs text-on-surface-variant max-w-lg mt-1">Our directors maintain ties with collectors in Geneva, London, Dubai, and Monaco. Submit a confidential acquisition mandate.</p>
+              </div>
+              <button class="px-space-lg py-2.5 rounded-DEFAULT bg-primary text-on-primary text-xs uppercase tracking-widest font-bold hover:bg-primary-fixed transition-colors shadow-lg whitespace-nowrap gold-glow"
+                      onclick="VelocityApp.navigate('contact')">
+                Initiate Mandate
+              </button>
+            </div>
+
+          </section>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- ================= VIEW 3: VEHICLE DOSSIER ================= -->
+    <div class="view-section hidden flex flex-col w-full" id="view-dossier">
+      
+      <!-- Dossier Heading Banner -->
+      <section class="w-full px-space-md sm:px-space-xl pt-space-lg pb-space-sm bg-surface border-b border-white/5">
+        <div class="max-w-7xl mx-auto flex flex-col gap-2">
+          
+          <!-- Navigational Trail -->
+          <nav class="flex items-center gap-1.5 text-outline text-xs uppercase tracking-wider">
+            <a class="hover:text-primary transition-colors cursor-pointer" onclick="VelocityApp.navigate('home')">Atelier Index</a>
+            <span class="text-outline-variant">/</span>
+            <a class="hover:text-primary transition-colors cursor-pointer" onclick="VelocityApp.navigate('inventory')">Current Inventory</a>
+            <span class="text-outline-variant">/</span>
+            <span class="text-on-surface font-semibold" id="dossier-car-name">Ferrari 296 GTB</span>
+          </nav>
+
+          <!-- Title & Utilities Row -->
+          <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-space-md pt-1">
+            <div class="flex flex-col gap-1">
+              <div class="flex flex-wrap items-center gap-1.5">
+                <span class="px-2 py-0.5 rounded-DEFAULT bg-primary-container text-on-primary-container text-[10px] uppercase tracking-widest font-bold">Provenance Certified</span>
+                <span class="px-2 py-0.5 rounded-DEFAULT bg-surface-container-high text-primary text-[10px] uppercase tracking-wider font-semibold" id="dossier-allocation">1 of 12 Indian Allocations</span>
+                <span class="px-2 py-0.5 rounded-DEFAULT bg-surface-container-low text-secondary text-[10px] uppercase tracking-wider font-semibold" id="dossier-location">Mumbai BKC Atelier Suite</span>
+              </div>
+              <h1 class="font-display text-3xl sm:text-5xl text-on-surface uppercase tracking-tight font-extrabold leading-none mt-1">
+                Ferrari 296 GTB
+              </h1>
+              <p class="text-sm text-primary tracking-wide font-medium" id="dossier-car-variant">
+                Assetto Fiorano Atelier Track Edition • 2024 Series
+              </p>
+            </div>
+
+            <!-- Dossier Action Buttons -->
+            <div class="flex items-center flex-wrap gap-2">
+              <button class="flex items-center gap-1.5 px-space-md py-2 rounded-DEFAULT bg-surface-container hover:bg-surface-container-high text-on-surface transition-colors border border-white/5 shadow-sm" 
+                      id="dossier-vault-btn" 
+                      onclick="VelocityApp.toggleVault(state.activeCarId)">
+                <span class="material-symbols-outlined text-primary text-lg" style="font-variation-settings: 'FILL' 1;">favorite</span>
+                <span class="text-xs uppercase tracking-widest text-primary font-bold">In Vault</span>
+              </button>
+              
+              <button class="flex items-center gap-1.5 px-space-md py-2 rounded-DEFAULT bg-surface-container hover:bg-surface-container-high text-on-surface-variant hover:text-on-surface transition-colors border border-white/5"
+                      onclick="navigator.clipboard.writeText(window.location.href); VelocityApp.showToast ? VelocityApp.showToast('Dossier link copied to clipboard.') : alert('Link copied');">
+                <span class="material-symbols-outlined text-lg">share</span>
+                <span class="text-xs uppercase tracking-widest">Share</span>
+              </button>
+
+              <button class="flex items-center gap-1.5 px-space-md py-2 rounded-DEFAULT bg-surface-container hover:bg-surface-container-high text-on-surface-variant hover:text-on-surface transition-colors border border-white/5"
+                      onclick="window.print()">
+                <span class="material-symbols-outlined text-lg">file_download</span>
+                <span class="text-xs uppercase tracking-widest">Spec PDF</span>
+              </button>
+
+              <button class="flex items-center gap-1.5 px-space-md py-2 rounded-DEFAULT bg-surface-container-high text-primary hover:bg-surface-variant transition-colors border border-primary/30"
+                      onclick="VelocityApp.addToCompare(state.activeCarId); VelocityApp.navigate('compare');">
+                <span class="material-symbols-outlined text-lg">compare_arrows</span>
+                <span class="text-xs uppercase tracking-widest font-bold">Compare Bench</span>
+              </button>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Visual Studio Canvas & Viewport Showcase -->
+      <section class="w-full px-space-md sm:px-space-xl py-space-lg bg-surface max-w-7xl mx-auto">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg">
+          
+          <!-- Stage Left: Viewport (8 Cols) -->
+          <div class="lg:col-span-8 flex flex-col gap-space-md">
+            <div class="relative w-full aspect-[16/10] bg-surface-container-lowest rounded-DEFAULT overflow-hidden shadow-2xl border border-white/10 group">
+              <img class="w-full h-full object-cover transition-all duration-700" 
+                   id="dossier-main-img" 
+                   src="https://lh3.googleusercontent.com/aida-public/AB6AXuBfT_LtdTwzhv6M_6--26_WpzKldY7wrxxUVNdGvntZ8Hueba0N5VOlBJeD2UB3_MFa9cdN5InchtSqqH1hIYajwL6Tl7-n8RbcIo7nIGm9iSymPzHZzBiPTq2qjYyGCjpU6FsJ3VN54VyMeXzmu5yVqRebmMP4qLlEU0j-hVMkZjcgy24VJnHycQGyG9QCs-x29ZdkusY4BS8m5BrqzPdSZlGoV1ovHDE1PrVseHQ" 
+                   alt="Hypercar Viewport">
+              
+              <div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-transparent to-black/30 pointer-events-none"></div>
+              
+              <!-- Top Viewport Control Tabs -->
+              <div class="absolute top-space-md left-space-md flex items-center gap-1 bg-surface-container-lowest/85 backdrop-blur-md p-1 rounded-DEFAULT border border-white/10">
+                <button class="px-space-md py-1 rounded-DEFAULT bg-primary text-on-primary text-xs uppercase tracking-widest font-bold transition-all" 
+                        id="btn-view-ext" onclick="VelocityApp.switchDossierView('exterior')">
+                  Studio 360°
+                </button>
+                <button class="px-space-md py-1 rounded-DEFAULT text-on-surface-variant hover:text-on-surface text-xs uppercase tracking-widest font-bold transition-all" 
+                        id="btn-view-int" onclick="VelocityApp.switchDossierView('cockpit')">
+                  Cockpit View
+                </button>
+                <button class="px-space-md py-1 rounded-DEFAULT text-on-surface-variant hover:text-on-surface text-xs uppercase tracking-widest font-bold transition-all" 
+                        id="btn-view-aero" onclick="VelocityApp.switchDossierView('aero')">
+                  Aero Dynamics
+                </button>
+              </div>
+
+              <!-- Technical Watermark / VIN Overlay -->
+              <div class="absolute bottom-space-md left-space-md flex flex-col pointer-events-none">
+                <span class="text-[10px] text-primary tracking-widest uppercase font-bold">Atelier Chassis Ref</span>
+                <span class="text-sm text-on-surface font-mono tracking-wider" id="dossier-vin">ZFF96NJA*R0304921</span>
+              </div>
+            </div>
+
+            <!-- Thumbnail Strip -->
+            <div class="flex items-center gap-2 overflow-x-auto pb-1" id="dossier-thumbnails">
+              <!-- Dynamically loaded -->
+            </div>
+
+            <!-- INTERACTIVE ENGINE ACOUSTICS SOUND SIMULATOR -->
+            <div class="p-space-md bg-surface-container-low rounded-DEFAULT border border-white/5 flex flex-col sm:flex-row items-center justify-between gap-space-md shadow-lg">
+              <div class="flex items-center gap-space-sm">
+                <div class="w-12 h-12 rounded-full bg-primary/10 border border-primary/30 flex items-center justify-center text-primary">
+                  <span class="material-symbols-outlined text-2xl">volume_up</span>
+                </div>
+                <div>
+                  <span class="text-[10px] uppercase tracking-widest text-primary font-bold block">Engine Telemetry & Exhaust Acoustic Simulator</span>
+                  <span class="text-sm font-bold text-on-surface" id="sound-profile-badge">V6 Twin-Turbo Hybrid</span>
+                  <span class="text-[11px] text-outline block">Formula 1 Hot-V Acoustics with Overrun Crackles</span>
+                </div>
+              </div>
+
+              <div class="flex items-center gap-2">
+                <button class="px-space-md py-2 rounded-DEFAULT bg-surface-container border border-white/10 hover:border-primary text-on-surface text-xs uppercase font-bold flex items-center gap-1.5 transition-all"
+                        id="btn-engine-ignite" onclick="VelocityApp.toggleEngineSound()">
+                  <span class="material-symbols-outlined text-primary">play_circle</span>
+                  <span>Start Ignition</span>
+                </button>
+                <button class="px-space-md py-2 rounded-DEFAULT bg-primary text-on-primary text-xs uppercase font-bold hover:bg-primary-fixed flex items-center gap-1.5 transition-all gold-glow"
+                        onclick="VelocityApp.revEngineThrottle()">
+                  <span class="material-symbols-outlined">speed</span>
+                  <span>Rev Throttle (8.5k RPM)</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Vehicle Narrative -->
+            <div class="p-space-lg bg-surface-container rounded-DEFAULT border border-white/5">
+              <h3 class="font-display text-lg uppercase text-on-surface font-bold mb-2">Engineering & Provenance Overview</h3>
+              <p class="text-sm text-on-surface-variant leading-relaxed" id="dossier-desc">
+                <!-- Dynamically loaded -->
+              </p>
+              
+              <div class="mt-space-md pt-space-md border-t border-white/5">
+                <span class="text-xs uppercase text-primary font-bold tracking-widest block mb-2">Factory Specifications & Options</span>
+                <ul class="grid grid-cols-1 sm:grid-cols-2 gap-2" id="dossier-features-list">
+                  <!-- Dynamically loaded -->
+                </ul>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Stage Right: Quick Telemetry & Concierge Dock (4 Cols) -->
+          <div class="lg:col-span-4 flex flex-col gap-space-md">
+            
+            <!-- Price & Capital Deck -->
+            <div class="p-space-lg bg-surface-container rounded-DEFAULT border border-white/10 shadow-xl flex flex-col gap-space-sm">
+              <div class="flex items-center justify-between pb-2 border-b border-white/5">
+                <span class="text-[11px] text-outline uppercase font-bold">Bonded Ex-Showroom</span>
+                <span class="font-display text-2xl text-primary font-bold" id="dossier-price">₹ 5.40 Cr</span>
+              </div>
+
+              <!-- 4 Telemetry Metrics -->
+              <div class="grid grid-cols-2 gap-2 py-1">
+                <div class="p-space-sm bg-surface-container-lowest rounded-DEFAULT text-center border border-white/5">
+                  <span class="text-[10px] text-outline uppercase block">Output</span>
+                  <span class="font-display text-xl text-on-surface font-bold" id="dossier-power">830 HP</span>
+                </div>
+                <div class="p-space-sm bg-surface-container-lowest rounded-DEFAULT text-center border border-white/5">
+                  <span class="text-[10px] text-outline uppercase block">0-100 km/h</span>
+                  <span class="font-display text-xl text-on-surface font-bold" id="dossier-acc">2.9s</span>
+                </div>
+                <div class="p-space-sm bg-surface-container-lowest rounded-DEFAULT text-center border border-white/5">
+                  <span class="text-[10px] text-outline uppercase block">V-Max</span>
+                  <span class="font-display text-xl text-on-surface font-bold" id="dossier-vmax">330 km/h</span>
+                </div>
+                <div class="p-space-sm bg-surface-container-lowest rounded-DEFAULT text-center border border-white/5">
+                  <span class="text-[10px] text-outline uppercase block">Dry Kerb Wt</span>
+                  <span class="font-display text-xl text-on-surface font-bold" id="dossier-weight">1,470 kg</span>
+                </div>
+              </div>
+
+              <!-- Bespoke Color Swatch Cluster -->
+              <div class="pt-2 border-t border-white/5 flex flex-col gap-1.5">
+                <div class="flex justify-between items-center text-xs">
+                  <span class="text-outline uppercase font-bold">Atelier Livery</span>
+                  <span class="text-primary font-bold" id="active-color-name">Rosso Corsa Racing Stripe</span>
+                </div>
+                <div class="flex items-center gap-2 pt-1" id="swatch-cluster">
+                  <!-- Dynamically loaded -->
+                </div>
+              </div>
+
+              <!-- Concierge Test Drive CTA -->
+              <button class="w-full mt-2 py-3 rounded-DEFAULT bg-primary text-on-primary text-xs uppercase tracking-widest font-bold hover:bg-primary-fixed transition-colors shadow-lg gold-glow"
+                      onclick="VelocityApp.openTestDriveModal(state.activeCarId)">
+                Book Private Atelier Test Drive
+              </button>
+            </div>
+
+            <!-- Tailored Finance Calculator Card -->
+            <div class="p-space-md bg-surface-container-low rounded-DEFAULT border border-white/5 flex flex-col gap-space-sm shadow-md">
+              <div class="flex items-center justify-between pb-1 border-b border-white/5">
+                <span class="text-[11px] text-primary uppercase font-bold tracking-wider">Atelier Finance Estimator</span>
+                <span class="text-xs text-on-surface font-mono font-bold" id="dossier-emi-output">₹ 8,14,000 / mo</span>
+              </div>
+              
+              <div class="flex flex-col gap-1">
+                <div class="flex justify-between text-[11px] text-outline">
+                  <span>Down Payment (35%)</span>
+                  <span id="dossier-dp-display" class="text-on-surface font-mono">₹ 1.89 Cr (35%)</span>
+                </div>
+                <input class="w-full accent-primary bg-surface-variant h-1 rounded" id="dossier-slider-dp" type="range"/>
+              </div>
+
+              <div class="flex flex-col gap-1">
+                <div class="flex justify-between text-[11px] text-outline">
+                  <span>Tenure</span>
+                  <span id="dossier-tenure-display" class="text-on-surface font-mono">48 Months (4 Yrs)</span>
+                </div>
+                <input class="w-full accent-primary bg-surface-variant h-1 rounded" id="dossier-slider-tenure" max="60" min="24" step="12" type="range" value="48"/>
+              </div>
+
+              <input id="dossier-slider-rate" type="hidden" value="8.5"/>
+
+              <div class="grid grid-cols-3 gap-1 text-[10px] bg-surface-container p-2 rounded-DEFAULT text-center font-mono mt-1">
+                <div>
+                  <span class="text-outline block">Principal</span>
+                  <span id="dossier-stat-principal" class="text-on-surface font-bold">₹ 3.51 Cr</span>
+                </div>
+                <div>
+                  <span class="text-outline block">Interest</span>
+                  <span id="dossier-stat-interest" class="text-on-surface font-bold">₹ 39.7 L</span>
+                </div>
+                <div>
+                  <span class="text-outline block">Total Outlay</span>
+                  <span id="dossier-stat-total" class="text-primary font-bold">₹ 5.79 Cr</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Direct Support Desk -->
+            <div class="p-space-md bg-surface-container rounded-DEFAULT border border-white/5 flex items-center justify-between">
+              <div>
+                <span class="text-[10px] text-outline uppercase font-bold block">Assigned Atelier Curator</span>
+                <span class="text-xs font-bold text-on-surface">Karanbir Malhotra</span>
+                <span class="text-[10px] text-primary block">+91 22 6902 4400</span>
+              </div>
+              <button class="px-space-md py-1.5 rounded-DEFAULT bg-surface-container-high text-on-surface text-[10px] uppercase font-bold hover:text-primary transition-colors"
+                      onclick="VelocityApp.navigate('contact')">
+                Direct Message
+              </button>
+            </div>
+
+          </div>
+
+        </div>
+
+        <!-- Full Technical Spec Matrix Sheet -->
+        <div class="mt-space-xl p-space-lg bg-surface-container-lowest rounded-xl border border-white/5 shadow-2xl">
+          <div class="flex items-center justify-between pb-space-sm mb-space-md border-b border-white/5">
+            <div>
+              <span class="text-xs text-primary uppercase tracking-widest font-bold">Atelier Specification Deck</span>
+              <h3 class="font-display text-xl text-on-surface uppercase font-bold mt-0.5">Comprehensive Telemetry Parameters</h3>
+            </div>
+            <span class="text-xs text-outline font-mono uppercase">Verified via Velocity Technical Lab Mumbai</span>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-x-space-xl gap-y-2 text-xs">
+            
+            <div class="flex items-center justify-between py-2 border-b border-white/5">
+              <span class="text-outline uppercase">Internal Combustion Architecture</span>
+              <span class="text-on-surface font-mono font-bold" id="spec-engine">3.0L 120° V6 Twin-Turbo + E-Motor PHEV</span>
+            </div>
+
+            <div class="flex items-center justify-between py-2 border-b border-white/5">
+              <span class="text-outline uppercase">Displacement</span>
+              <span class="text-on-surface font-mono font-bold" id="spec-displacement">2,992 cc</span>
+            </div>
+
+            <div class="flex items-center justify-between py-2 border-b border-white/5">
+              <span class="text-outline uppercase">Transmission</span>
+              <span class="text-on-surface font-mono font-bold" id="spec-transmission">8-Speed F1 Dual-Clutch</span>
+            </div>
+
+            <div class="flex items-center justify-between py-2 border-b border-white/5">
+              <span class="text-outline uppercase">Drivetrain Telemetry</span>
+              <span class="text-on-surface font-mono font-bold" id="spec-drivetrain">Rear-Wheel Drive with E-Diff</span>
+            </div>
+
+            <div class="flex items-center justify-between py-2 border-b border-white/5">
+              <span class="text-outline uppercase">Maximum Combined Output</span>
+              <span class="text-primary font-mono font-bold" id="spec-power">830 HP</span>
+            </div>
+
+            <div class="flex items-center justify-between py-2 border-b border-white/5">
+              <span class="text-outline uppercase">Peak Torque</span>
+              <span class="text-on-surface font-mono font-bold" id="spec-torque">740 Nm @ 6,250 RPM</span>
+            </div>
+
+            <div class="flex items-center justify-between py-2 border-b border-white/5">
+              <span class="text-outline uppercase">0 - 100 km/h Sprint</span>
+              <span class="text-primary font-mono font-bold" id="spec-acc">2.9s</span>
+            </div>
+
+            <div class="flex items-center justify-between py-2 border-b border-white/5">
+              <span class="text-outline uppercase">Maximum Velocity (V-Max)</span>
+              <span class="text-on-surface font-mono font-bold" id="spec-top-speed">330 km/h</span>
+            </div>
+
+            <div class="flex items-center justify-between py-2 border-b border-white/5">
+              <span class="text-outline uppercase">Dry Kerb Weight</span>
+              <span class="text-on-surface font-mono font-bold" id="spec-weight">1,470 kg</span>
+            </div>
+
+            <div class="flex items-center justify-between py-2 border-b border-white/5">
+              <span class="text-outline uppercase">Power-to-Weight Ratio</span>
+              <span class="text-on-surface font-mono font-bold" id="spec-p2w">564 HP/Tonne</span>
+            </div>
+
+            <div class="flex items-center justify-between py-2 border-b border-white/5">
+              <span class="text-outline uppercase">Aerodynamic Downforce</span>
+              <span class="text-on-surface font-mono font-bold" id="spec-downforce">360 kg @ 250 km/h</span>
+            </div>
+
+            <div class="flex items-center justify-between py-2 border-b border-white/5">
+              <span class="text-outline uppercase">Braking Distance (100 - 0 km/h)</span>
+              <span class="text-on-surface font-mono font-bold" id="spec-brakes">29.5 m (Carbon Ceramic)</span>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+    </div>
+
+    <!-- ================= VIEW 4: COMPARISON MATRIX ================= -->
+    <div class="view-section hidden flex flex-col w-full" id="view-compare">
+      <!-- Matrix Header Section -->
+      <div class="w-full px-space-md sm:px-space-xl pt-space-lg pb-space-md max-w-[1720px] mx-auto">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-space-md">
+          <div class="flex flex-col max-w-4xl">
+            <div class="flex items-center gap-2 mb-1">
+              <span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+              <span class="text-xs uppercase tracking-widest text-primary font-bold">Precision Telemetry Bench · Direct Head-to-Head</span>
+              <span class="text-[10px] px-1.5 py-0.5 rounded-DEFAULT bg-surface-container-high text-outline uppercase font-mono">Matrix v4.8</span>
+            </div>
+            <h1 class="font-display text-3xl sm:text-5xl text-on-surface uppercase font-extrabold tracking-tight">Velocity Technical Matrix</h1>
+            <p class="text-sm text-secondary mt-1 max-w-3xl">Evaluate performance dynamics, technical architecture, and telemetry across your curated shortlist.</p>
+          </div>
+
+          <!-- Matrix Controls -->
+          <div class="flex flex-wrap items-center gap-2">
+            <button class="px-space-md py-2 rounded-DEFAULT bg-surface-container hover:bg-surface-container-high text-on-surface text-xs uppercase tracking-wider font-bold transition-all flex items-center gap-1.5 border border-white/10"
+                    id="highlightDifferencesBtn" onclick="VelocityApp.toggleDifferences()">
+              <span class="material-symbols-outlined text-base text-primary">compare_arrows</span>
+              <span>Highlight Deltas</span>
+            </button>
+
+            <button class="px-space-md py-2 rounded-DEFAULT bg-surface-container hover:bg-surface-container-high text-on-surface text-xs uppercase tracking-wider font-bold transition-all flex items-center gap-1.5 border border-white/10"
+                    onclick="window.print()">
+              <span class="material-symbols-outlined text-base">download</span>
+              <span>Export Dossier</span>
+            </button>
+
+            <button class="px-space-md py-2 rounded-DEFAULT bg-primary-container text-on-primary-container hover:bg-primary text-xs uppercase tracking-widest font-bold transition-all flex items-center gap-1.5 shadow-lg gold-glow"
+                    id="saveComparisonBtn" onclick="VelocityApp.savePortfolio()">
+              <span class="material-symbols-outlined text-base">bookmark_add</span>
+              <span id="saveComparisonText">Save Portfolio</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Telemetry Summary Bar -->
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 mt-space-md p-space-sm rounded-DEFAULT bg-surface-container-lowest border border-white/5">
+          <div class="flex flex-col px-space-sm py-1">
+            <span class="text-[10px] uppercase text-outline font-bold">Shortlist Benchmark</span>
+            <span class="font-display text-lg text-on-surface font-bold" id="compare-summary-count">3 Supercars Selected</span>
+          </div>
+          <div class="flex flex-col px-space-sm py-1">
+            <span class="text-[10px] uppercase text-outline font-bold">Combined Output</span>
+            <span class="font-display text-lg text-primary font-bold" id="compare-summary-hp">2,125 HP Combined</span>
+          </div>
+          <div class="flex flex-col px-space-sm py-1">
+            <span class="text-[10px] uppercase text-outline font-bold">Median Acceleration</span>
+            <span class="font-display text-lg text-on-surface font-bold" id="compare-summary-acc">3.10s (0-100 km/h)</span>
+          </div>
+          <div class="flex flex-col px-space-sm py-1">
+            <span class="text-[10px] uppercase text-outline font-bold">Atelier Allocation</span>
+            <span class="font-display text-lg text-secondary font-bold">Immediate Bonded Delivery</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Comparison Matrix Bench Wrapper (Sticky Table) -->
+      <div class="w-full px-space-md sm:px-space-xl pb-space-xl max-w-[1720px] mx-auto overflow-x-auto">
+        <div id="comparison-bench-grid">
+          <!-- Dynamically populated by VelocityApp.renderComparisonMatrix() -->
+        </div>
+
+        <!-- Candidate Cars Drawer / Section to Add to Matrix -->
+        <div class="mt-space-xl p-space-lg bg-surface-container-low rounded-xl border border-white/5" id="comparison-candidate-drawer">
+          <div class="flex items-center justify-between mb-space-md pb-2 border-b border-white/5">
+            <div>
+              <span class="text-xs text-primary uppercase font-bold tracking-widest">Atelier Vault Reserve</span>
+              <h3 class="font-display text-xl text-on-surface uppercase font-bold mt-0.5">Available Candidates for Comparative Bench</h3>
+            </div>
+            <span class="text-xs text-outline">Select any vehicle to swap or engage into Column 4</span>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-space-md" id="comparison-candidates-list">
+            <!-- Dynamically populated by VelocityApp.renderComparisonCandidates() -->
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ================= VIEW 5: CATEGORIES ================= -->
+    <div class="view-section hidden flex flex-col w-full" id="view-categories">
+      <div class="w-full px-space-md sm:px-space-xl py-space-xl max-w-7xl mx-auto">
+        <div class="flex flex-col items-center text-center mb-space-xl">
+          <span class="text-xs text-primary uppercase tracking-widest font-bold">Disciplines of Velocity</span>
+          <h1 class="font-display text-4xl sm:text-5xl text-on-surface uppercase font-extrabold mt-1">Curated Atelier Portfolios</h1>
+          <p class="text-sm text-on-surface-variant max-w-2xl mt-2 leading-relaxed">
+            From Le Mans homologated aerodynamic weapons to silent monolithic electrified grand tourers, explore our vehicles cataloged by engineering philosophy.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-space-xl" id="categories-grid">
+          <!-- Dynamically populated by VelocityApp.renderCategoriesView() -->
+        </div>
+      </div>
+    </div>
+
+    <!-- ================= VIEW 6: ABOUT ================= -->
+    <div class="view-section hidden flex flex-col w-full" id="view-about">
+      <section class="w-full px-space-md sm:px-space-xl py-space-xl max-w-7xl mx-auto">
+        
+        <div class="flex flex-col items-center text-center mb-space-xl max-w-3xl mx-auto">
+          <span class="text-xs text-primary uppercase tracking-widest font-bold">Heritage & Atelier Philosophy</span>
+          <h1 class="font-display text-4xl sm:text-5xl text-on-surface uppercase font-extrabold mt-1">Precision Luxury Dark Minimalism</h1>
+          <p class="text-base text-on-surface-variant mt-3 leading-relaxed">
+            Velocity Motors Atelier operates at the intersection of aeronautical engineering, discreet wealth preservation, and high-performance prestige. We serve ultra-high-net-worth collectors, motorsport trustees, and patrons of bespoke automotive art.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-space-lg mb-space-xl">
+          <div class="p-space-lg bg-surface-container rounded-xl border border-white/5 shadow-xl">
+            <span class="material-symbols-outlined text-4xl text-primary mb-2">fingerprint</span>
+            <h3 class="font-display text-xl text-on-surface uppercase font-bold">Discreet Provenance</h3>
+            <p class="text-sm text-on-surface-variant mt-2 leading-relaxed">
+              Every vehicle undergoes forensic chassis numbering verification, telemetry log analysis, and dyno-meter validation. Zero grey-market compromises.
+            </p>
+          </div>
+
+          <div class="p-space-lg bg-surface-container rounded-xl border border-white/5 shadow-xl">
+            <span class="material-symbols-outlined text-4xl text-primary mb-2">flight</span>
+            <h3 class="font-display text-xl text-on-surface uppercase font-bold">Bonded Logistics</h3>
+            <p class="text-sm text-on-surface-variant mt-2 leading-relaxed">
+              We maintain climate-controlled bonded storage facilities across Mumbai BKC, Delhi Aerocity, Bengaluru Lavelle Road, and Dubai DIFC Gate Precinct with 48-hour enclosed air/road dispatch.
+            </p>
+          </div>
+
+          <div class="p-space-lg bg-surface-container rounded-xl border border-white/5 shadow-xl">
+            <span class="material-symbols-outlined text-4xl text-primary mb-2">shield</span>
+            <h3 class="font-display text-xl text-on-surface uppercase font-bold">120-Point Inspection</h3>
+            <p class="text-sm text-on-surface-variant mt-2 leading-relaxed">
+              Our factory-certified master technicians conduct compression testing, hybrid high-voltage cell balancing, paint depth microscopy, and track telemetry verification.
+            </p>
+          </div>
+        </div>
+
+        <div class="bg-surface-container-low rounded-xl p-space-xl border border-white/5 shadow-2xl flex flex-col md:flex-row items-center justify-between gap-space-xl">
+          <div>
+            <span class="text-xs text-primary uppercase font-bold tracking-widest">Private Atelier Syndicate</span>
+            <h2 class="font-display text-2xl text-on-surface uppercase font-bold mt-1">Book a Private Suite Consultation</h2>
+            <p class="text-sm text-on-surface-variant max-w-xl mt-1">Experience physical consultations in our private suites with champagne lounge and bespoke materials ateliers.</p>
+          </div>
+          <button class="px-space-xl py-3.5 rounded-DEFAULT bg-primary text-on-primary text-xs uppercase tracking-widest font-bold hover:bg-primary-fixed transition-colors shadow-lg gold-glow whitespace-nowrap"
+                  onclick="VelocityApp.navigate('contact')">
+            Schedule Private Appointment
+          </button>
+        </div>
+
+      </section>
+    </div>
+
+    <!-- ================= VIEW 7: PRIVATE DESK / CONTACT ================= -->
+    <div class="view-section hidden flex flex-col w-full" id="view-contact">
+      <section class="w-full px-space-md sm:px-space-xl py-space-xl max-w-7xl mx-auto">
+        <div class="flex flex-col items-center text-center mb-space-xl max-w-2xl mx-auto">
+          <span class="text-xs text-primary uppercase tracking-widest font-bold">Confidential Concierge Protocol</span>
+          <h1 class="font-display text-4xl sm:text-5xl text-on-surface uppercase font-extrabold mt-1">Private Client Desk</h1>
+          <p class="text-sm text-on-surface-variant mt-2">Submit an acquisition mandate, schedule a private track session, or arrange a white-glove doorstep inspection.</p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl">
+          
+          <!-- Mandate Form (7 Cols) -->
+          <div class="lg:col-span-7 bg-surface-container rounded-xl p-space-lg sm:p-space-xl border border-white/10 shadow-2xl">
+            <h3 class="font-display text-xl text-on-surface uppercase font-bold mb-space-md">Initiate Confidential Mandate</h3>
+            
+            <form class="flex flex-col gap-space-md" onsubmit="event.preventDefault(); VelocityApp.showToast ? VelocityApp.showToast('Mandate received by Atelier Managing Director. Cipher: VM-MANDATE-882') : null; this.reset(); if(window.velocitySound) window.velocitySound.playGoldChime();">
+              
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md">
+                <div class="flex flex-col gap-1">
+                  <label class="text-[11px] text-outline uppercase font-bold">Full Patron Name *</label>
+                  <input class="bg-surface-container-lowest text-xs py-2.5 px-space-md rounded-DEFAULT border border-white/5 text-on-surface focus:outline-none focus:border-primary" required="" type="text" placeholder="e.g. Rajeshwar V. Rao"/>
+                </div>
+                <div class="flex flex-col gap-1">
+                  <label class="text-[11px] text-outline uppercase font-bold">Privileged Email *</label>
+                  <input class="bg-surface-container-lowest text-xs py-2.5 px-space-md rounded-DEFAULT border border-white/5 text-on-surface focus:outline-none focus:border-primary font-mono" required="" type="email" placeholder="client@privatedesk.com"/>
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md">
+                <div class="flex flex-col gap-1">
+                  <label class="text-[11px] text-outline uppercase font-bold">Telephone / WhatsApp *</label>
+                  <input class="bg-surface-container-lowest text-xs py-2.5 px-space-md rounded-DEFAULT border border-white/5 text-on-surface focus:outline-none focus:border-primary font-mono" required="" type="tel" placeholder="+91 98200 XXXXX"/>
+                </div>
+                <div class="flex flex-col gap-1">
+                  <label class="text-[11px] text-outline uppercase font-bold">Preferred Atelier Suite</label>
+                  <select class="bg-surface-container-lowest text-xs py-2.5 px-space-md rounded-DEFAULT border border-white/5 text-on-surface focus:outline-none focus:border-primary cursor-pointer">
+                    <option>Mumbai - Bandra Kurla Complex</option>
+                    <option>Delhi NCR - Aerocity Horizon</option>
+                    <option>Bengaluru - Lavelle Road Gallery</option>
+                    <option>Dubai - DIFC Gate Precinct</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="flex flex-col gap-1">
+                <label class="text-[11px] text-outline uppercase font-bold">Vehicle of Interest or Bespoke Search Request</label>
+                <input class="bg-surface-container-lowest text-xs py-2.5 px-space-md rounded-DEFAULT border border-white/5 text-on-surface focus:outline-none focus:border-primary" type="text" placeholder="e.g. Ferrari 296 GTB, Porsche 911 GT3 RS, or Off-Market Pagani / Bugatti"/>
+              </div>
+
+              <div class="flex flex-col gap-1">
+                <label class="text-[11px] text-outline uppercase font-bold">Confidential Mandate Notes</label>
+                <textarea class="bg-surface-container-lowest text-xs p-space-md rounded-DEFAULT border border-white/5 text-on-surface focus:outline-none focus:border-primary h-24" placeholder="Mention financing parameters, trade-in portfolio, or track day requirements..."></textarea>
+              </div>
+
+              <label class="flex items-center gap-2 cursor-pointer text-xs text-outline">
+                <input type="checkbox" checked="" class="accent-primary"/>
+                <span>Request mutual non-disclosure agreement (NDA) before disclosing serial numbers.</span>
+              </label>
+
+              <button class="w-full py-3 rounded-DEFAULT bg-primary text-on-primary text-xs uppercase tracking-widest font-bold hover:bg-primary-fixed transition-colors shadow-lg gold-glow mt-1" type="submit">
+                Transmit Confidential Mandate
+              </button>
+            </form>
+          </div>
+
+          <!-- Direct Lines & Physical Ateliers (5 Cols) -->
+          <div class="lg:col-span-5 flex flex-col gap-space-md">
+            
+            <div class="p-space-lg bg-surface-container-low rounded-xl border border-white/5 shadow-md flex flex-col gap-space-sm">
+              <span class="text-xs text-primary uppercase font-bold tracking-widest">Global Atelier Suites</span>
+              
+              <div class="flex flex-col gap-space-sm pt-2">
+                <div class="pb-2 border-b border-white/5">
+                  <span class="text-sm font-bold text-on-surface block">Mumbai Atelier Suite</span>
+                  <p class="text-xs text-outline">One BKC, G-Block, Bandra Kurla Complex, Mumbai 400051</p>
+                  <span class="text-[11px] text-primary font-mono">+91 22 6902 4400</span>
+                </div>
+
+                <div class="pb-2 border-b border-white/5">
+                  <span class="text-sm font-bold text-on-surface block">Delhi NCR Horizon Pavilion</span>
+                  <p class="text-xs text-outline">Aerocity Worldmark 3, IGI Airport Precinct, New Delhi 110037</p>
+                  <span class="text-[11px] text-primary font-mono">+91 11 4982 7700</span>
+                </div>
+
+                <div class="pb-2 border-b border-white/5">
+                  <span class="text-sm font-bold text-on-surface block">Bengaluru Lavelle Gallery</span>
+                  <p class="text-xs text-outline">Lavelle Mansion, Lavelle Road, Bengaluru 560001</p>
+                  <span class="text-[11px] text-primary font-mono">+91 80 2291 3300</span>
+                </div>
+
+                <div>
+                  <span class="text-sm font-bold text-on-surface block">Dubai DIFC Gate Precinct</span>
+                  <p class="text-xs text-outline">Gate Village Building 04, DIFC, Dubai, UAE</p>
+                  <span class="text-[11px] text-primary font-mono">+971 4 390 1200</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="p-space-md bg-surface-container rounded-xl border border-white/5 flex items-center gap-space-sm">
+              <span class="material-symbols-outlined text-3xl text-primary">verified_user</span>
+              <div>
+                <span class="text-xs font-bold text-on-surface uppercase block">White-Glove Guarantee</span>
+                <span class="text-[11px] text-outline">Insured transit, bonded customs clearance, and track telemetry delivery.</span>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+      </section>
+    </div>
+
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="w-full bg-surface-container-lowest text-on-surface-variant pt-space-xl pb-space-lg border-t border-white/5 mt-auto">
+    <div class="w-full px-space-md sm:px-space-xl max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-space-xl mb-space-xl">
+      
+      <!-- Brand & Mission -->
+      <div class="lg:col-span-2 flex flex-col gap-space-md pr-space-lg">
+        <div class="flex items-center gap-space-sm cursor-pointer" onclick="VelocityApp.navigate('home')">
+          <img alt="VELOCITY MOTORS Emblem" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/AEtjO1XZQJRscmIzPSD2tRtVr8Fd4jh6bb2oZPHRDkDbZGyanTPbW1YSUTsc3-icMbdl96XzKGbYueM-aH-4hRs2xMNHuRlc0HCLNJuPCC-AM8V74Cb8AsnjNQPCwGMnJJBwAAGHy8RdCaLLidHR1Dyzvakes9xiph-E3DYf168EiUUJN19UmsgnYC2VNH2c7FPryFf2sIMENCggrc21MhxDXw4HcIFYWWX25lri6Pg2Ije7"/>
+          <span class="font-display text-xl uppercase tracking-wider text-on-surface font-bold">Velocity Motors</span>
+        </div>
+        <p class="text-xs text-on-surface-variant leading-relaxed max-w-md">
+          Private automotive atelier serving discerning collectors globally. Precision engineering, peerless curation, and discreet acquisition of the world's most coveted hypercars and classic icons.
+        </p>
+        <div class="flex flex-wrap items-center gap-2 pt-1">
+          <span class="text-[10px] px-2 py-1 rounded-DEFAULT bg-surface-container text-primary uppercase font-bold tracking-wider">ISO 9001 Concierge Certified</span>
+          <span class="text-[10px] px-2 py-1 rounded-DEFAULT bg-surface-container text-secondary uppercase font-bold tracking-wider">Bespoke Provenance Verified</span>
+        </div>
+      </div>
+
+      <!-- Categories -->
+      <div class="flex flex-col gap-2">
+        <span class="text-xs uppercase tracking-widest text-primary font-bold mb-1">Car Disciplines</span>
+        <a class="text-xs hover:text-primary transition-colors cursor-pointer" onclick="VelocityApp.filterByCategory('supercar')">Hypercars & Track</a>
+        <a class="text-xs hover:text-primary transition-colors cursor-pointer" onclick="VelocityApp.filterByCategory('sedan')">Grand Touring & Saloons</a>
+        <a class="text-xs hover:text-primary transition-colors cursor-pointer" onclick="VelocityApp.filterByCategory('suv')">Performance SUVs</a>
+        <a class="text-xs hover:text-primary transition-colors cursor-pointer" onclick="VelocityApp.filterByCategory('ev')">Electrified Architecture</a>
+        <a class="text-xs hover:text-primary transition-colors cursor-pointer" onclick="VelocityApp.navigate('inventory')">All 10 Allocations</a>
+      </div>
+
+      <!-- Private Ateliers -->
+      <div class="flex flex-col gap-2">
+        <span class="text-xs uppercase tracking-widest text-primary font-bold mb-1">Private Ateliers</span>
+        <div class="text-xs">
+          <p class="text-on-surface font-semibold">Mumbai BKC</p>
+          <p class="text-outline text-[11px]">Bandra Kurla Complex</p>
+        </div>
+        <div class="text-xs">
+          <p class="text-on-surface font-semibold">Delhi NCR</p>
+          <p class="text-outline text-[11px]">Aerocity Horizon Pavilion</p>
+        </div>
+        <div class="text-xs">
+          <p class="text-on-surface font-semibold">Bengaluru</p>
+          <p class="text-outline text-[11px]">Lavelle Road Gallery</p>
+        </div>
+        <div class="text-xs">
+          <p class="text-on-surface font-semibold">Dubai DIFC</p>
+          <p class="text-outline text-[11px]">Gate Precinct 04</p>
+        </div>
+      </div>
+
+      <!-- Atelier Dispatch -->
+      <div class="flex flex-col gap-2">
+        <span class="text-xs uppercase tracking-widest text-primary font-bold mb-1">Atelier Dispatch</span>
+        <p class="text-xs text-on-surface-variant">Receive privileged notices on private allocations.</p>
+        <div class="flex flex-col gap-1 mt-1">
+          <div class="flex items-center rounded-DEFAULT bg-surface-container-low p-1 border border-white/5">
+            <input class="bg-transparent px-2 py-1 text-xs text-on-surface placeholder:text-outline focus:outline-none w-full font-mono" placeholder="CONFIDENTIAL INBOX" type="email"/>
+            <button class="px-3 py-1 rounded-DEFAULT bg-primary-container text-on-primary-container text-xs uppercase font-bold hover:bg-primary transition-colors" onclick="VelocityApp.showToast ? VelocityApp.showToast('Subscribed to confidential dispatch.') : null;">
+              Join
+            </button>
+          </div>
+          <span class="text-[10px] text-outline">Instant confirmation protocol</span>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Copyright & Disclaimer -->
+    <div class="w-full px-space-md sm:px-space-xl max-w-7xl mx-auto pt-space-md border-t border-white/5 flex flex-col md:flex-row items-center justify-between gap-2 text-xs text-outline">
+      <p>© 2025 VELOCITY MOTORS ATELIER. ALL RIGHTS RESERVED. SOVEREIGN CLIENTELE NETWORK.</p>
+      <div class="flex items-center gap-space-lg">
+        <a class="hover:text-on-surface transition-colors cursor-pointer" onclick="VelocityApp.navigate('about')">Discreet Privacy Protocol</a>
+        <a class="hover:text-on-surface transition-colors cursor-pointer" onclick="VelocityApp.navigate('about')">Commission Terms</a>
+        <a class="hover:text-on-surface transition-colors cursor-pointer" onclick="VelocityApp.navigate('contact')">Concierge Dispatch</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= GLOBAL MODALS & DRAWERS ================= -->
+
+  <!-- 1. VAULT (WISHLIST) SLIDE-OVER DRAWER -->
+  <div class="fixed inset-0 z-50 hidden transition-opacity duration-300 opacity-0" id="vault-backdrop">
+    <div class="absolute inset-0 bg-black/75 backdrop-blur-sm" onclick="VelocityApp.closeVaultDrawer()"></div>
+    <div class="absolute right-0 top-0 h-full w-full max-w-md bg-surface-container-lowest border-l border-white/10 shadow-2xl flex flex-col transform translate-x-full transition-transform duration-300" id="vault-drawer">
+      
+      <div class="p-space-lg border-b border-white/5 flex items-center justify-between">
+        <div class="flex items-center gap-2">
+          <span class="material-symbols-outlined text-primary text-xl">favorite</span>
+          <span class="font-display text-lg text-on-surface uppercase font-bold">Private Atelier Vault</span>
+          <span class="text-xs px-2 py-0.5 rounded-DEFAULT bg-primary text-on-primary font-bold" id="vault-drawer-count">2</span>
+        </div>
+        <button class="p-1 rounded text-outline hover:text-on-surface" onclick="VelocityApp.closeVaultDrawer()">
+          <span class="material-symbols-outlined text-xl">close</span>
+        </button>
+      </div>
+
+      <div class="flex-1 overflow-y-auto p-space-md flex flex-col gap-2" id="vault-items-list">
+        <!-- Dynamically loaded by VelocityApp.renderVaultItems() -->
+      </div>
+
+      <div class="p-space-md border-t border-white/5 bg-surface-container flex flex-col gap-2">
+        <div class="flex items-center justify-between text-xs text-outline">
+          <span>Bonded Storage</span>
+          <span class="text-primary font-semibold">Immediate Priority Dispatch</span>
+        </div>
+        <div class="grid grid-cols-2 gap-2 mt-1">
+          <button class="py-2.5 rounded-DEFAULT bg-surface-container-high text-on-surface text-xs uppercase font-bold hover:text-primary" onclick="VelocityApp.closeVaultDrawer(); VelocityApp.navigate('compare')">
+            Compare Vault
+          </button>
+          <button class="py-2.5 rounded-DEFAULT bg-primary text-on-primary text-xs uppercase font-bold hover:bg-primary-fixed gold-glow" onclick="VelocityApp.closeVaultDrawer(); VelocityApp.openTestDriveModal(state.vault[0] || 'ferrari-296-gtb')">
+            Schedule Drives
+          </button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- 2. PRIVATE TEST DRIVE BOOKING MODAL -->
+  <div class="fixed inset-0 z-50 hidden transition-opacity duration-300 opacity-0 flex items-center justify-center p-space-md" id="test-drive-modal">
+    <div class="absolute inset-0 bg-black/80 backdrop-blur-md" onclick="VelocityApp.closeTestDriveModal()"></div>
+    
+    <div class="modal-card relative w-full max-w-xl bg-surface-container rounded-xl border border-white/10 shadow-2xl p-space-lg sm:p-space-xl flex flex-col gap-space-md transform scale-95 transition-transform duration-300 z-10 max-h-[90vh] overflow-y-auto">
+      <div class="flex items-center justify-between pb-2 border-b border-white/5">
+        <div>
+          <span class="text-[10px] text-primary uppercase font-bold tracking-widest block">White-Glove Protocol</span>
+          <h3 class="font-display text-2xl text-on-surface uppercase font-bold">Book Private Test Drive</h3>
+        </div>
+        <button class="p-1 rounded text-outline hover:text-on-surface" onclick="VelocityApp.closeTestDriveModal()">
+          <span class="material-symbols-outlined text-xl">close</span>
+        </button>
+      </div>
+
+      <form class="flex flex-col gap-space-md" onsubmit="VelocityApp.handleTestDriveSubmit(event)">
+        
+        <div class="flex flex-col gap-1">
+          <label class="text-[11px] text-outline uppercase font-bold">Select Atelier Allocation *</label>
+          <div class="relative">
+            <select class="w-full bg-surface-container-lowest text-xs py-2.5 px-space-md rounded-DEFAULT border border-white/5 text-on-surface focus:outline-none focus:border-primary cursor-pointer"
+                    id="modal-car-select">
+              <!-- Dynamically populated -->
+            </select>
+            <span class="material-symbols-outlined absolute right-2.5 top-2.5 text-outline pointer-events-none text-sm">unfold_more</span>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md">
+          <div class="flex flex-col gap-1">
+            <label class="text-[11px] text-outline uppercase font-bold">Atelier Location *</label>
+            <select class="bg-surface-container-lowest text-xs py-2.5 px-space-md rounded-DEFAULT border border-white/5 text-on-surface focus:outline-none focus:border-primary cursor-pointer"
+                    id="modal-atelier-select">
+              <option value="Mumbai BKC Suite">Mumbai - Bandra Kurla Complex</option>
+              <option value="Delhi Aerocity Pavilion">Delhi NCR - Aerocity Horizon</option>
+              <option value="Bengaluru Lavelle Gallery">Bengaluru - Lavelle Road</option>
+              <option value="Dubai DIFC Precinct">Dubai - DIFC Gate Precinct</option>
+            </select>
+          </div>
+
+          <div class="flex flex-col gap-1">
+            <label class="text-[11px] text-outline uppercase font-bold">Preferred Date *</label>
+            <input class="bg-surface-container-lowest text-xs py-2.5 px-space-md rounded-DEFAULT border border-white/5 text-on-surface focus:outline-none focus:border-primary font-mono cursor-pointer" 
+                   id="modal-date" type="date" value="2026-11-10"/>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md">
+          <div class="flex flex-col gap-1">
+            <label class="text-[11px] text-outline uppercase font-bold">Client Full Name *</label>
+            <input class="bg-surface-container-lowest text-xs py-2.5 px-space-md rounded-DEFAULT border border-white/5 text-on-surface focus:outline-none focus:border-primary" 
+                   id="modal-client-name" required="" type="text" placeholder="Rajeshwar V. Rao"/>
+          </div>
+
+          <div class="flex flex-col gap-1">
+            <label class="text-[11px] text-outline uppercase font-bold">Contact Number *</label>
+            <input class="bg-surface-container-lowest text-xs py-2.5 px-space-md rounded-DEFAULT border border-white/5 text-on-surface focus:outline-none focus:border-primary font-mono" 
+                   required="" type="tel" placeholder="+91 98200 XXXXX"/>
+          </div>
+        </div>
+
+        <div class="p-space-sm bg-surface-container-lowest rounded-DEFAULT border border-white/5 text-[11px] text-outline flex items-center gap-2">
+          <span class="material-symbols-outlined text-primary text-base">local_taxi</span>
+          <span>Complimentary Mercedes-Maybach Chauffeur dispatch to your residence or private aviation hangar.</span>
+        </div>
+
+        <button class="w-full py-3 rounded-DEFAULT bg-primary text-on-primary text-xs uppercase tracking-widest font-bold hover:bg-primary-fixed transition-colors shadow-lg gold-glow mt-1" type="submit">
+          Confirm Private Test Drive Session
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- 3. BOOKING CONFIRMATION RECEIPT MODAL -->
+  <div class="fixed inset-0 z-50 hidden transition-opacity duration-300 opacity-0 flex items-center justify-center p-space-md" id="booking-confirm-modal">
+    <div class="absolute inset-0 bg-black/85 backdrop-blur-md" onclick="document.getElementById('booking-confirm-modal').classList.add('hidden')"></div>
+    <div class="relative w-full max-w-lg bg-surface-container rounded-xl border border-primary/40 shadow-2xl p-space-xl flex flex-col items-center text-center gap-space-md z-10 gold-glow-lg">
+      
+      <div class="w-16 h-16 rounded-full bg-primary/20 border-2 border-primary flex items-center justify-center text-primary">
+        <span class="material-symbols-outlined text-3xl">verified</span>
+      </div>
+
+      <span class="text-xs text-primary uppercase font-bold tracking-widest">White-Glove Protocol Confirmed</span>
+      <h3 class="font-display text-2xl text-on-surface uppercase font-bold leading-tight">Atelier Access Cipher Issued</h3>
+      
+      <div class="w-full bg-surface-container-lowest p-space-md rounded-DEFAULT border border-white/10 flex flex-col gap-2 my-2 text-left">
+        <div class="flex justify-between items-center pb-2 border-b border-white/5">
+          <span class="text-[10px] text-outline uppercase font-bold">Booking Access Cipher</span>
+          <span class="text-sm font-mono font-bold text-primary" id="confirm-ref-code">VM-MUM-9402</span>
+        </div>
+        <div class="flex justify-between items-center text-xs">
+          <span class="text-outline">Vehicle</span>
+          <span class="text-on-surface font-semibold" id="confirm-car-name">Ferrari 296 GTB</span>
+        </div>
+        <div class="flex justify-between items-center text-xs">
+          <span class="text-outline">Client</span>
+          <span class="text-on-surface font-semibold" id="confirm-client-name">Patron</span>
+        </div>
+        <div class="flex justify-between items-center text-xs">
+          <span class="text-outline">Location</span>
+          <span class="text-on-surface font-semibold" id="confirm-atelier">Mumbai BKC Suite</span>
+        </div>
+        <div class="flex justify-between items-center text-xs">
+          <span class="text-outline">Date</span>
+          <span class="text-on-surface font-mono" id="confirm-date">Immediate</span>
+        </div>
+      </div>
+
+      <p class="text-xs text-on-surface-variant">An Atelier Liaison officer has been assigned. Please present this cipher upon arrival at the bonded reception suite.</p>
+
+      <button class="w-full py-2.5 rounded-DEFAULT bg-primary text-on-primary text-xs uppercase tracking-widest font-bold hover:bg-primary-fixed transition-colors"
+              onclick="document.getElementById('booking-confirm-modal').classList.add('hidden')">
+        Acknowledge & Close
+      </button>
+    </div>
+  </div>
+
+  <!-- 4. GLOBAL SEARCH PALETTE MODAL -->
+  <div class="fixed inset-0 z-50 hidden transition-opacity duration-200 opacity-0 flex items-start justify-center pt-24 p-space-md" id="search-palette-modal">
+    <div class="absolute inset-0 bg-black/80 backdrop-blur-sm" onclick="VelocityApp.closeSearchModal()"></div>
+    <div class="relative w-full max-w-2xl bg-surface-container rounded-xl border border-white/15 shadow-2xl overflow-hidden z-10">
+      
+      <div class="p-space-md bg-surface-container-low border-b border-white/10 flex items-center gap-space-sm">
+        <span class="material-symbols-outlined text-primary text-2xl">search</span>
+        <input class="bg-transparent text-sm text-on-surface placeholder:text-outline focus:outline-none w-full uppercase font-mono" 
+               id="palette-input" 
+               placeholder="SEARCH BY MODEL, BRAND, POWER (V8/V12), OR BODY STYLE..." 
+               oninput="VelocityApp.handleSearchPaletteInput(this.value)"/>
+        <button class="text-xs text-outline font-mono px-1.5 py-0.5 bg-surface-container rounded" onclick="VelocityApp.closeSearchModal()">ESC</button>
+      </div>
+
+      <div class="p-space-md max-h-96 overflow-y-auto flex flex-col gap-2" id="palette-results">
+        <!-- Dynamically rendered -->
+      </div>
+
+      <div class="p-space-sm bg-surface-container-lowest border-t border-white/5 flex items-center justify-between text-[11px] text-outline px-space-md">
+        <span>Quick jump to vehicle dossier</span>
+        <span>Press <kbd class="px-1 py-0.5 bg-surface-container rounded font-mono">ESC</kbd> to exit</span>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- 5. TACTILE GLASSMORPHIC TOAST NOTIFICATION -->
+  <div class="fixed bottom-6 right-6 z-50 transform translate-y-24 opacity-0 transition-all duration-300 pointer-events-none px-space-lg py-space-sm rounded-DEFAULT bg-surface-container-highest text-on-surface text-xs font-semibold flex items-center gap-space-sm shadow-2xl border border-primary/30 gold-glow" 
+       id="global-toast">
+    <span class="material-symbols-outlined text-primary text-lg" id="toast-icon">check_circle</span>
+    <span id="toast-message">Telemetry updated</span>
+  </div>
+
+  <!-- Scripts -->
+  <script src="js/data.js"></script>
+  <script src="js/soundEngine.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

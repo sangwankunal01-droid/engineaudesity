@@ -1,0 +1,22 @@
+{
+  "name": "velocity-motors-luxury-marketplace",
+  "version": "1.0.0",
+  "description": "Velocity Motors Atelier - Ultra-Luxury Automotive Marketplace & Telemetry Portal",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test_build.js"
+  },
+  "keywords": [
+    "luxury",
+    "hypercars",
+    "marketplace",
+    "atelier",
+    "telemetry",
+    "supercars",
+    "ferrari",
+    "porsche"
+  ],
+  "author": "Velocity Motors Atelier",
+  "license": "UNLICENSED"
+}
